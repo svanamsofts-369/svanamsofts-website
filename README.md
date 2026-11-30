@@ -55,3 +55,8 @@ The approved master artwork is defined in [`BRAND-ASSETS-LOCK.md`](BRAND-ASSETS-
 - About: `/about.html`
 
 The Solutions and About pages intentionally describe capabilities and approach without presenting unbuilt concepts as released products. Before launch, replace the temporary logo references only after the owner's two original master PNG files have been uploaded unchanged and visually checked.
+
+
+## Current logo display
+
+Until the two approved master PNG files are physically uploaded, site headers use a neutral plain-text company name and pages do not load the earlier approximate SVG logo or favicon. This is intentional: the unapproved SVG interpretations must not be presented as the final identity. After the exact master PNGs are added unchanged, update the header and app/browser icon references to those files and verify them visually before launch.
