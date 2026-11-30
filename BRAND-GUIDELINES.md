@@ -1,42 +1,44 @@
-# SVANAMSOFTS — Brand identity
+# SVANAMSOFTS — Official brand identity
 
-## Approved identity direction
+## Approved logo
+The approved identity is the premium-minimal, custom geometric **SVANAMSOFTS** wordmark shown in the final Brand Identity Showcase supplied by the company owner.
 
-Premium minimal, wordmark-first identity. The company name is the primary logo; no separate decorative symbol is used in the primary wordmark.
+- **Primary wordmark:** SVANAMSOFTS
+- **Official tagline:** Technology that moves business forward.
+- **Distinctive detail:** a cyan-to-blue forward-motion sweep crossing the letter A.
+- **App icon:** white stylised S with a cyan/blue forward-motion stroke on a blue gradient rounded square.
+- The company name remains the primary logo. The S app icon is a compact derivative for app tiles and favicons, not a replacement for the wordmark.
 
-**Primary wordmark:** SVANAMSOFTS  
-**Tagline:** Technology that moves business forward.
-
-## Colour palette
+## Official colour palette
 
 | Colour | Hex | Use |
 |---|---|---|
 | Deep Navy | `#0B1F44` | Primary dark brand colour |
-| Tech Blue | `#007BFF` | Primary accent; SOFTS wordmark |
-| Sky Blue | `#00C6FF` | Secondary accent |
-| Modern Gray | `#F5F7FA` | Light backgrounds and contrast |
-| White | `#FFFFFF` | Dark-surface wordmark |
+| Tech Blue | `#007BFF` | Primary blue accent |
+| Sky Blue | `#00C6FF` | Secondary highlight and motion accent |
+| Modern Gray | `#F5F7FA` | Light backgrounds |
+| White | `#FFFFFF` | Reverse logo and contrast |
 
-## Logo usage
+## Reusable assets
 
-- Use `assets/svanamsofts-wordmark.svg` on dark backgrounds.
-- Use `assets/svanamsofts-wordmark-light.svg` on white or light backgrounds.
-- Use `assets/svanamsofts-app-icon.svg` for app tiles and square brand placements.
-- Use `favicon.svg` for the website browser icon.
-- Keep the wordmark proportions intact; do not stretch, rotate, add effects, or change the brand colours.
-- Keep clear space around the logo at least equal to the height of the letter S.
-- The tagline is optional at small sizes. Never shrink it until it becomes unreadable.
+- `assets/svanamsofts-wordmark.svg` — reverse/white wordmark for dark surfaces.
+- `assets/svanamsofts-wordmark-light.svg` — navy wordmark for light surfaces.
+- `assets/svanamsofts-app-icon.svg` — app tile artwork.
+- `favicon.svg` — compact browser icon derived from the same S-and-sweep motif.
 
-## Typography
+## Usage rules
 
-Use Manrope for the primary brand and interface typography, with a clean sans-serif fallback. Use a restrained monospaced face only for technical labels and metadata.
+- Preserve the wordmark proportions and the A sweep.
+- Use the light wordmark on white/light surfaces and the reverse wordmark on dark surfaces.
+- Use the app icon only where a compact square mark is needed.
+- Do not substitute the earlier generic S icon or plain text-only logo.
+- Do not add the tagline at sizes where it becomes unreadable; use the wordmark without tagline for small placements if a dedicated compact variant is created.
+- Keep clear space around the logo and never stretch, skew, rotate or recolour the assets.
 
-## Brand voice
+## Typography and voice
 
-Clear, capable, thoughtful, confident and practical. Avoid exaggerated claims. Describe products as released, in development or planned accurately.
+Use Manrope (or a visually close geometric sans-serif fallback) for brand and interface typography. Brand voice: clear, capable, thoughtful, confident and practical.
 
-## Brand principles
+**Brand principles:** INNOVATE · AUTOMATE · EMPOWER
 
-INNOVATE · AUTOMATE · EMPOWER
-
-This guide records the approved design direction. Trademark clearance and final legal brand checks are separate from visual approval.
+Visual approval is not trademark clearance; legal availability should be checked separately before registration or enforcement.
