@@ -13,8 +13,8 @@ nav?.querySelectorAll('a').forEach(link => link.addEventListener('click', () => 
 document.querySelector('#year').textContent = new Date().getFullYear();
 
 // Official SvanamSOFTS artwork: use the exact owner-approved PNG masters.
-const officialWordmarkPath = "assets/brand/approved-wordmark.png";
-const officialAppIconPath = "assets/brand/approved-app-icon.png";
+const officialWordmarkPath = "assets/brand/official-wordmark.png";
+const officialAppIconPath = "assets/brand/official-app-icon.png";
 document.querySelectorAll(".brand").forEach(brand => {
   const home = brand.getAttribute("href") || "/";
   const label = brand.getAttribute("aria-label") || "SvanamSOFTS home";
