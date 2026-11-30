@@ -4,8 +4,8 @@
 **LOCKED.** The two original owner-approved PNGs are the only authoritative logo artwork. No redesign, tracing, recolouring, cropping, simplification or substitution is permitted.
 
 ## Official master artwork
-- Full wordmark: `assets/brand/approved-wordmark.png` — 1450 × 265 px. Includes exact SVANAMSOFTS lettering, the blue sweep crossing A, and the tagline “Technology that moves business forward.”
-- App icon: `assets/brand/approved-app-icon.png` — 183 × 183 px. Blue rounded-square button containing the approved white S and blue motion design.
+- Full wordmark: `assets/brand/official-wordmark.png` — 1450 × 265 px. Includes exact SVANAMSOFTS lettering, the blue sweep crossing A, and the tagline “Technology that moves business forward.”
+- App icon: `assets/brand/official-app-icon.png` — 183 × 183 px. Blue rounded-square button containing the approved white S and blue motion design.
 
 ## Approved colours
 - Deep Navy: `#0B1F44`
