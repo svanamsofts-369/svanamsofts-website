@@ -1,0 +1,41 @@
+# SVANAM SOFTS — Company Website
+
+A responsive, static company website for SVANAM SOFTS. Built with semantic HTML, custom CSS and lightweight vanilla JavaScript. No build step or framework is required.
+
+## Preview locally
+
+Open `index.html` in a browser, or run a local static server:
+
+```bash
+python -m http.server 8000
+```
+
+Then visit http://localhost:8000.
+
+## Deploy with Cloudflare Pages
+
+1. In Cloudflare, open **Workers & Pages** and choose **Create application → Pages → Connect to Git**.
+2. Select the GitHub repository `svanamsofts-369/svanamsofts-website`.
+3. Use branch `main`.
+4. Framework preset: **None**.
+5. Build command: leave empty.
+6. Build output directory: `/` (the repository root).
+7. Save and deploy.
+
+After the first deployment, add `svanamsofts.com` and optionally `www.svanamsofts.com` under the Pages project's **Custom domains**. Follow the DNS instructions Cloudflare provides; do not delete existing DNS records without checking what they serve.
+
+## Before public launch
+
+- Confirm the preferred public contact email and replace `hello@svanamsofts.com` if needed.
+- Confirm the legal business name, address and any registration details before publishing them.
+- Add approved product screenshots, store links and verified social profiles when available.
+- Publish privacy and terms pages if the site later collects personal information or offers account-based services.
+
+## Project structure
+
+- `index.html` — page content and metadata
+- `styles.css` — responsive visual system and layouts
+- `script.js` — mobile navigation and footer year
+- `favicon.svg` — brand mark
+
+The industry sections describe solution areas SVANAM SOFTS can develop for; they are not claims that every listed product is already released.
