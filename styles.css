@@ -52,3 +52,8 @@
 .status-pill{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(0,198,255,.35);padding:8px 11px;font:9px var(--mono);letter-spacing:1px;color:#dcecff}
 .status-pill i{width:7px;height:7px;border-radius:50%;background:#00C6FF;box-shadow:0 0 12px #00C6FF}
 .status-panel p{font-size:12px;line-height:1.9;color:var(--muted);margin:20px 0 0;max-width:650px}
+
+/* Temporary plain-text company-name fallback; replace with the exact approved PNG only after upload. */
+.brand-text{display:block;font-size:19px;font-weight:800;letter-spacing:-.8px;color:#f2f4f8;white-space:nowrap}
+.footer-brand .brand-text{font-size:16px}
+@media(max-width:700px){.brand-text{font-size:18px}.footer-brand .brand-text{font-size:15px}}
