@@ -67,7 +67,7 @@ for rel, spec in EXPECTED.items():
     digest = hashlib.sha256(data).hexdigest()
     if digest != spec["sha256"]:
         errors.append(f"Brand master hash mismatch: {rel} ({digest})")
-    if len(data) < 24 or data[:8] != b"\\x89PNG\\r\\n\\x1a\\n":
+    if len(data) < 24 or data[:8] != b"\x89PNG\r\n\x1a\n":
         errors.append(f"Invalid PNG file: {rel}")
         continue
     dimensions = struct.unpack(">II", data[16:24])
@@ -75,6 +75,6 @@ for rel, spec in EXPECTED.items():
         errors.append(f"Brand master dimensions mismatch: {rel} ({dimensions})")
 
 if errors:
-    print("\\n".join(f"ERROR: {item}" for item in errors))
+    print("\n".join(f"ERROR: {item}" for item in errors))
     sys.exit(1)
 print(f"PASS: {len(PAGES)} HTML pages, local links, anchors and both locked brand masters verified.")
