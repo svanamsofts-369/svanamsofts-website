@@ -1,7 +1,7 @@
 # SVANAMSOFTS — Official brand identity
 
 ## Approved logo
-The approved identity is the premium-minimal, custom geometric **SVANAMSOFTS** wordmark shown in the final Brand Identity Showcase supplied by the company owner.
+The approved master reference is the exact Brand Identity Showcase image supplied by the company owner. The wordmark SVGs have been vector-traced from its custom lettering and tagline; the A's blue sweep and the original letter shapes must be preserved. The app icon and favicon use the matching S-and-motion-stroke concept.
 
 - **Primary wordmark:** SVANAMSOFTS
 - **Official tagline:** Technology that moves business forward.
