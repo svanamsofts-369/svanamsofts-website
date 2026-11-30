@@ -33,10 +33,12 @@ After the first deployment, add `svanamsofts.com` and optionally `www.svanamsoft
 
 ## Project structure
 
-- `index.html` — page content and metadata
+- `index.html` — homepage content and metadata
+- `solutions.html` — mobile, web, business and automation capabilities
+- `about.html` — company positioning and working approach
 - `styles.css` — responsive visual system and layouts
 - `script.js` — mobile navigation and footer year
-- `favicon.svg` — brand mark
+- `favicon.svg` — current temporary favicon (replace only after exact approved artwork is stored)
 
 The industry sections describe solution areas SVANAM SOFTS can develop for; they are not claims that every listed product is already released.
 
@@ -44,3 +46,12 @@ The industry sections describe solution areas SVANAM SOFTS can develop for; they
 ## Brand identity
 
 The approved master artwork is defined in [`BRAND-ASSETS-LOCK.md`](BRAND-ASSETS-LOCK.md). The two original PNG images supplied by the owner are authoritative: the full wordmark and the blue app icon. Do not use, publish, or substitute the earlier approximate SVG logo files as approved brand artwork. The official tagline is **Technology that moves business forward.** The master PNGs still need to be uploaded unchanged to `assets/brand/official-wordmark.png` and `assets/brand/official-app-icon.png`.
+
+
+## Website pages added
+
+- Home: `/`
+- Solutions: `/solutions.html`
+- About: `/about.html`
+
+The Solutions and About pages intentionally describe capabilities and approach without presenting unbuilt concepts as released products. Before launch, replace the temporary logo references only after the owner's two original master PNG files have been uploaded unchanged and visually checked.
