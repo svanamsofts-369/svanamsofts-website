@@ -39,3 +39,8 @@ After the first deployment, add `svanamsofts.com` and optionally `www.svanamsoft
 - `favicon.svg` — brand mark
 
 The industry sections describe solution areas SVANAM SOFTS can develop for; they are not claims that every listed product is already released.
+
+
+## Brand identity
+
+The approved SVANAMSOFTS premium-minimal wordmark identity is documented in [`BRAND-GUIDELINES.md`](BRAND-GUIDELINES.md). Reusable SVG assets are in `assets/`: dark-surface wordmark, light-surface wordmark and derived app icon. The root `favicon.svg` is the website favicon. The official tagline is **Technology that moves business forward.**
