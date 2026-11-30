@@ -36,6 +36,8 @@ After the first deployment, add `svanamsofts.com` and optionally `www.svanamsoft
 - `index.html` — homepage content and metadata
 - `solutions.html` — mobile, web, business and automation capabilities
 - `about.html` — company positioning and working approach
+- `svanam-2w-dealer.html` — product overview with development status clearly identified
+- `404.html` — custom not-found page for Cloudflare Pages
 - `styles.css` — responsive visual system and layouts
 - `script.js` — mobile navigation and footer year
 - `favicon.svg` — current temporary favicon (replace only after exact approved artwork is stored)
@@ -53,6 +55,8 @@ The approved master artwork is defined in [`BRAND-ASSETS-LOCK.md`](BRAND-ASSETS-
 - Home: `/`
 - Solutions: `/solutions.html`
 - About: `/about.html`
+- Product overview: `/svanam-2w-dealer.html`
+- Not found: `/404.html`
 
 The Solutions and About pages intentionally describe capabilities and approach without presenting unbuilt concepts as released products. Before launch, replace the temporary logo references only after the owner's two original master PNG files have been uploaded unchanged and visually checked.
 
