@@ -64,3 +64,13 @@ The Solutions and About pages intentionally describe capabilities and approach w
 ## Current logo display
 
 Until the two approved master PNG files are physically uploaded, site headers use a neutral plain-text company name and pages do not load the earlier approximate SVG logo or favicon. This is intentional: the unapproved SVG interpretations must not be presented as the final identity. After the exact master PNGs are added unchanged, update the header and app/browser icon references to those files and verify them visually before launch.
+
+
+## Official brand artwork (design locked)
+
+The owner-approved original PNG masters are the only approved logo artwork:
+
+- `assets/brand/approved-wordmark.png` — exact full wordmark, including the blue A-sweep and tagline.
+- `assets/brand/approved-app-icon.png` — exact blue app tile and white S artwork.
+
+Website header/footer and browser icon code now references these paths. The binary PNG files must be committed at these exact paths for the artwork to display. Do not substitute earlier SVG approximations.
