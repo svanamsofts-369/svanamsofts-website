@@ -43,4 +43,4 @@ The industry sections describe solution areas SVANAM SOFTS can develop for; they
 
 ## Brand identity
 
-The approved SVANAMSOFTS premium-minimal wordmark identity is documented in [`BRAND-GUIDELINES.md`](BRAND-GUIDELINES.md). Reusable SVG assets are in `assets/`: dark-surface wordmark, light-surface wordmark and derived app icon. The root `favicon.svg` is the website favicon. The official tagline is **Technology that moves business forward.**
+The approved master artwork is defined in [`BRAND-ASSETS-LOCK.md`](BRAND-ASSETS-LOCK.md). The two original PNG images supplied by the owner are authoritative: the full wordmark and the blue app icon. Do not use, publish, or substitute the earlier approximate SVG logo files as approved brand artwork. The official tagline is **Technology that moves business forward.** The master PNGs still need to be uploaded unchanged to `assets/brand/official-wordmark.png` and `assets/brand/official-app-icon.png`.
