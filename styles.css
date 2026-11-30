@@ -79,3 +79,10 @@
 .footer{flex-wrap:wrap}
 @media(max-width:900px){.contact-details-grid{grid-template-columns:1fr 1fr;row-gap:28px}}
 @media(max-width:520px){.contact-details{padding-top:55px;padding-bottom:55px}.contact-details-grid{grid-template-columns:1fr;gap:22px}.contact-details-grid>div{padding-left:14px}.footer{justify-content:center;text-align:center}.footer-brand{width:100%;display:flex;justify-content:center}.footer>span{order:10;width:100%}}
+
+
+/* Main navigation: give the approved official wordmark stronger presence */
+.site-header .brand-logo{width:300px;height:auto;max-width:100%;object-fit:contain}
+@media(max-width:1000px){.site-header .brand-logo{width:270px}}
+@media(max-width:700px){.site-header .brand-logo{width:235px}}
+@media(max-width:390px){.site-header .brand-logo{width:215px}}
