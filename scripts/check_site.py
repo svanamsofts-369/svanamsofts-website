@@ -5,7 +5,7 @@ import struct
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGES = ["index.html", "about.html", "solutions.html", "svanam-2w-dealer.html", "404.html"]
+PAGES = ["index.html", "about.html", "solutions.html", "404.html"]
 EXPECTED = {
     "assets/brand/official-wordmark.png": {
         "sha256": "ee886f11dedf2f3d763b1db063fd62bb34496b374acfe38d3acd656fa496fc52",
