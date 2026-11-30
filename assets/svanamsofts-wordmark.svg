@@ -1,6 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 104" role="img" aria-labelledby="title desc">
-  <title id="title">SVANAMSOFTS</title><desc id="desc">SVANAM in white and SOFTS in technology blue, with the tagline Technology that moves business forward.</desc>
-  <text x="2" y="58" fill="#F5F7FA" font-family="Manrope, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-2.8">SVANAM</text>
-  <text x="272" y="58" fill="#1685FF" font-family="Manrope, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-2.8">SOFTS</text>
-  <text x="4" y="88" fill="#AAB6C8" font-family="Manrope, Arial, sans-serif" font-size="15" font-weight="500" letter-spacing="1.05">Technology that moves business forward.</text>
+  <title id="title">SVANAMSOFTS</title>
+  <desc id="desc">Custom geometric SVANAMSOFTS wordmark. A cyan and blue forward-motion sweep crosses the A. Tagline: Technology that moves business forward.</desc>
+  <defs><linearGradient id="brandBlue" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00C6FF"/><stop offset="1" stop-color="#007BFF"/></linearGradient></defs>
+  <text x="2" y="59" fill="#F5F7FA" font-family="Manrope, Montserrat, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-2.8">SVANAM</text>
+  <text x="272" y="59" fill="url(#brandBlue)" font-family="Manrope, Montserrat, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-2.8">SOFTS</text>
+  <path d="M111 57 C128 36 151 32 175 44 C155 41 137 49 124 64 Z" fill="url(#brandBlue)"/>
+  <text x="4" y="89" fill="#F5F7FA" opacity=".92" font-family="Manrope, Montserrat, Arial, sans-serif" font-size="14.5" font-weight="500" letter-spacing="1.05">Technology that moves business forward.</text>
 </svg>
