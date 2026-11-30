@@ -47,8 +47,9 @@ for page in PAGES:
                 errors.append(f"{page}: missing anchor #{ref[1:]}")
             continue
         local_path, _, fragment = ref.partition("#")
-        target = (ROOT / local_path.lstrip("/")) if local_path else path
-        if local_path.startswith("/"):
+        if local_path in ("", "/"):
+            target = path if local_path == "" else ROOT / "index.html"
+        else:
             target = ROOT / local_path.lstrip("/")
         if not target.is_file():
             errors.append(f"{page}: missing {kind} target {ref}")
