@@ -1,29 +1,28 @@
 # SvanamSOFTS — Official Brand Master Assets
 
-**Status: DESIGN LOCKED — do not redesign, redraw, crop, recolour, or substitute.**
+**Status: DESIGN LOCKED — owner-approved original artwork only.**
 
-The two original user-approved PNGs are the sole source of truth for the SvanamSOFTS identity.
+The two original PNG images supplied and approved by the owner on 30 November 2026 are the sole source of truth. Do not redraw, crop, recolour, simplify, stylise, or substitute either design.
 
 ## Master artwork
 
-1. **Full wordmark**
-   - Original upload: `Analysis output 1.png`
-   - Intended repository filename: `assets/brand/approved-wordmark.png`
-   - Dimensions: 1450 × 265 px
+1. **Official wordmark**
+   - Repository path: `assets/brand/approved-wordmark.png`
+   - Canvas: 1450 × 265 px
    - SHA-256: `ee886f11dedf2f3d763b1db063fd62bb34496b374acfe38d3acd656fa496fc52`
-   - Preserve the exact SVANAMSOFTS lettering, blue sweep through the A, colours, tagline, spacing and composition.
+   - Exact approved lettering, blue sweep through A, colours, tagline and composition.
 
-2. **App icon**
-   - Original upload: `svanamsofts-blue-app-icon-cropped(1).png`
-   - Intended repository filename: `assets/brand/approved-app-icon.png`
-   - Dimensions: 183 × 183 px
+2. **Official app icon**
+   - Repository path: `assets/brand/approved-app-icon.png`
+   - Canvas: 183 × 183 px
    - SHA-256: `fd040572efe0be942663c5018a92ec9e3c1763c8466b952826140cb0db4d9c2d`
-   - Preserve the exact blue rounded-square button and the complete white S / blue motion artwork inside it.
+   - Exact blue rounded-square tile with white S and blue motion artwork.
 
-## Non-negotiable brand rule
+## Usage
+- Use the full wordmark on the website header and footer.
+- Use the app icon for favicon and compact app identity.
+- Preserve original PNGs byte-for-byte. Any technical size variants must be derived copies; never overwrite the masters.
+- Do not use earlier approximate SVG logo files.
 
-Use these exact two master images wherever the full wordmark or app icon is required. Do not recreate them as approximate SVGs or alter their artwork. If another size or file format is needed, derive it from the original master without changing the design.
-
-## Repository storage note
-
-This manifest records the original assets and their SHA-256 fingerprints. The original binary image files are not yet present in the repository; this document records their exact fingerprints and required destinations. Therefore the original PNG bytes have **not** yet been committed to Git. Upload the two original PNGs unchanged to the paths above to complete repository storage; do not substitute the earlier SVG interpretations.
+## Storage status
+Website code now references the paths above. The Git repository still requires the original PNG binary files at these paths before the exact artwork can render. This manifest does not claim that those binary uploads have completed.
