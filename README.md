@@ -40,14 +40,15 @@ After the first deployment, add `svanamsofts.com` and optionally `www.svanamsoft
 - `404.html` — custom not-found page for Cloudflare Pages
 - `styles.css` — responsive visual system and layouts
 - `script.js` — mobile navigation and footer year
-- `favicon.svg` — current temporary favicon (replace only after exact approved artwork is stored)
+- `assets/brand/official-wordmark.png` — owner-approved full wordmark
+- `assets/brand/official-app-icon.png` — owner-approved app icon and browser icon
 
 The industry sections describe solution areas SVANAM SOFTS can develop for; they are not claims that every listed product is already released.
 
 
 ## Brand identity
 
-The approved master artwork is defined in [`BRAND-ASSETS-LOCK.md`](BRAND-ASSETS-LOCK.md). The two original PNG images supplied by the owner are authoritative: the full wordmark and the blue app icon. Do not use, publish, or substitute the earlier approximate SVG logo files as approved brand artwork. The official tagline is **Technology that moves business forward.** The master PNGs still need to be uploaded unchanged to `assets/brand/official-wordmark.png` and `assets/brand/official-app-icon.png`.
+The approved master artwork is defined in [`BRAND-ASSETS-LOCK.md`](BRAND-ASSETS-LOCK.md). The two original PNG images supplied by the owner are authoritative: the full wordmark and the blue app icon. Do not use, publish, or substitute the earlier approximate SVG logo files as approved brand artwork. The official tagline is **Technology that moves business forward.** Both master PNGs are committed unchanged at their official paths.
 
 
 ## Website pages added
@@ -74,3 +75,12 @@ The owner-approved original PNG masters are the only approved logo artwork:
 - `assets/brand/official-app-icon.png` — exact blue app tile and white S artwork.
 
 Website header/footer and browser icon code now references these paths. The binary PNG files are committed at these exact paths. Do not substitute earlier SVG approximations.
+
+
+## Brand integration status
+
+The exact owner-approved master PNGs are committed at:
+- `assets/brand/official-wordmark.png`
+- `assets/brand/official-app-icon.png`
+
+The header and footer on all main pages use the original wordmark PNG directly in HTML. The favicon and Apple touch icon reference the original app icon PNG. The logo artwork itself is not recreated or modified.
