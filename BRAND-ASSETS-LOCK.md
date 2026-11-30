@@ -25,4 +25,4 @@ The two original PNG images supplied and approved by the owner on 30 November 20
 - Do not use earlier approximate SVG logo files.
 
 ## Storage status
-Website code now references the paths above. The Git repository original PNG master files are now uploaded at these paths in GitHub. This manifest does not claim that those binary uploads have completed.
+Website code now references the paths above. The original PNG master files have now been uploaded to these paths in GitHub and the website code references these exact filenames.
