@@ -98,9 +98,3 @@
 
 
 /* Homepage hero typography — preserve the original headline hierarchy and requested single-line supporting statements */
-.hero h1.hero-message{font-family:var(--sans);font-size:clamp(62px,7.6vw,112px);font-weight:600;line-height:.98;letter-spacing:-.085em;text-transform:none;margin:34px 0 24px;max-width:100%;white-space:normal}
-.hero-message-primary{display:block;color:var(--ink);font-size:1em;line-height:inherit;letter-spacing:inherit;font-weight:inherit;white-space:nowrap}
-.hero-message-support{display:block;color:#00C6FF;font-size:clamp(16px,2vw,24px);line-height:1.2;letter-spacing:-.045em;font-weight:600;white-space:nowrap;margin-top:14px}
-.hero-message-tagline{display:block;color:#A9B8F5;font-size:clamp(14px,1.55vw,19px);line-height:1.2;letter-spacing:.015em;font-weight:600;white-space:nowrap;margin-top:12px}
-@media(max-width:1000px){.hero h1.hero-message{font-size:clamp(58px,7vw,82px)}.hero-message-support{font-size:clamp(15px,2.2vw,21px)}.hero-message-tagline{font-size:clamp(13px,1.8vw,17px)}}
-@media(max-width:700px){.hero h1.hero-message{font-size:clamp(54px,14vw,78px);line-height:.98;letter-spacing:-.085em}.hero-message-support{font-size:clamp(11px,3.3vw,17px);letter-spacing:-.05em;margin-top:12px}.hero-message-tagline{font-size:clamp(11px,3vw,15px);margin-top:10px}}
