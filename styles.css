@@ -199,3 +199,15 @@ html body .floating-social{left:22px!important;right:auto!important}
 @media(max-width:900px){.apps-clean-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.apps-clean-hero{padding-top:72px;padding-bottom:35px}.apps-clean-list{padding-top:12px;padding-bottom:65px}.apps-clean-grid{grid-template-columns:1fr;gap:14px}.apps-clean-card{display:grid;grid-template-columns:42% 1fr;align-items:stretch}.apps-clean-card>img{height:100%;min-height:180px;aspect-ratio:auto;object-fit:cover}.apps-clean-meta{padding:16px 14px}.apps-clean-meta h2{font-size:17px}.apps-clean-meta p{min-height:0;font-size:10px;margin-bottom:13px}.apps-download{padding:10px 11px}.apps-feedback-row{align-items:flex-start;flex-direction:column;gap:22px;padding-top:42px;padding-bottom:42px}}
 @media(max-width:380px){.apps-clean-card{grid-template-columns:38% 1fr}.apps-clean-meta{padding:13px 11px}.apps-clean-meta h2{font-size:15px}}
+
+
+/* Compact five-app layout */
+.apps-clean-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.apps-clean-meta{padding:12px 13px 14px}
+.apps-clean-meta>span{font-size:7px;letter-spacing:.7px}
+.apps-clean-meta h2{font-size:15px;letter-spacing:-.4px;margin:8px 0 5px}
+.apps-clean-meta p{font-size:9px;line-height:1.55;min-height:42px;margin-bottom:11px}
+.apps-download{padding:9px 10px;font-size:9px}
+@media(max-width:1100px){.apps-clean-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.apps-clean-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.apps-clean-grid{grid-template-columns:1fr}.apps-clean-card{display:grid;grid-template-columns:42% 1fr}.apps-clean-card>img{height:100%;min-height:150px;aspect-ratio:auto}.apps-clean-meta{padding:13px 12px}.apps-clean-meta h2{font-size:15px}.apps-clean-meta p{font-size:9px;min-height:0}}
