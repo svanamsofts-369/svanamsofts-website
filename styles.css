@@ -102,3 +102,9 @@
 
 /* Keep MAKE quieter than the main hero words. */
 .hero h1 .hero-make{font-size:.62em;letter-spacing:-.06em}
+
+
+/* Position the floating social buttons on the left side. */
+.floating-social{left:22px;right:auto}
+.floating-social a:hover{transform:translateX(4px)}
+@media(max-width:700px){.floating-social{left:10px;right:auto}}
