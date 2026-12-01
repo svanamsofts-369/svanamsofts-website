@@ -98,3 +98,7 @@
 
 
 /* Homepage hero typography — preserve the original headline hierarchy and requested single-line supporting statements */
+
+
+/* Keep MAKE quieter than the main hero words. */
+.hero h1 .hero-make{font-size:.62em;letter-spacing:-.06em}
