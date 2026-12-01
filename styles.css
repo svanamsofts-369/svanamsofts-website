@@ -211,3 +211,11 @@ html body .floating-social{left:22px!important;right:auto!important}
 @media(max-width:1100px){.apps-clean-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:700px){.apps-clean-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.apps-clean-grid{grid-template-columns:1fr}.apps-clean-card{display:grid;grid-template-columns:42% 1fr}.apps-clean-card>img{height:100%;min-height:150px;aspect-ratio:auto}.apps-clean-meta{padding:13px 12px}.apps-clean-meta h2{font-size:15px}.apps-clean-meta p{font-size:9px;min-height:0}}
+
+
+/* Preserve full poster artwork; keep Chakka's existing crop unchanged */
+.apps-clean-card:not(:nth-child(3))>img{
+  object-fit:contain;
+  object-position:center;
+  background:#fff;
+}
