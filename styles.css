@@ -95,3 +95,8 @@
 .floating-social svg{width:19px;height:19px;fill:currentColor}
 @media(max-width:700px){.floating-social{right:10px;gap:7px;padding:7px}.floating-social a{width:36px;height:36px}.floating-social svg{width:17px;height:17px}}
 @media(prefers-reduced-motion:reduce){.floating-social a{transition:none}}
+
+
+/* Homepage hero message: retain the site's Manrope typography and clean, unified headline treatment. */
+.hero h1.hero-message{font-family:var(--sans);font-size:clamp(29px,3.1vw,42px);font-weight:800;line-height:1.18;letter-spacing:-.065em;text-transform:uppercase;margin:34px 0 24px;white-space:nowrap}
+@media(max-width:700px){.hero h1.hero-message{font-size:clamp(23px,6.4vw,31px);line-height:1.28;letter-spacing:-.055em;white-space:normal}}
