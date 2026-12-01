@@ -108,3 +108,7 @@
 .floating-social{left:22px;right:auto}
 .floating-social a:hover{transform:translateX(4px)}
 @media(max-width:700px){.floating-social{left:10px;right:auto}}
+
+/* Force the social rail to stay on the left on every viewport. */
+html body .floating-social{left:22px!important;right:auto!important}
+@media(max-width:700px){html body .floating-social{left:10px!important;right:auto!important}}
