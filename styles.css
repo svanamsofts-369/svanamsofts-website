@@ -269,3 +269,17 @@ a.apps-download:hover{transform:translateY(-2px);border-color:#00C6FF;background
  .apps-feedback-row{align-items:flex-start;flex-direction:column}
  .apps-feedback-row .button{width:100%;justify-content:center}
 }
+
+
+/* Compact name-only hover popups requested for Products and Google Play */
+.nav-dropdown-panel{width:max-content;min-width:205px;max-width:260px;padding:6px;left:-12px;top:calc(100% - 2px);border-radius:9px;background:rgba(8,20,42,.98);box-shadow:0 15px 38px rgba(0,0,0,.24)}
+.nav-dropdown-panel a{display:block;padding:11px 13px;border-radius:6px;white-space:nowrap;color:#f4f8ff!important}
+.nav-dropdown-panel b{font-size:10px;font-weight:800;letter-spacing:.45px}
+.nav-dropdown-panel a:hover,.nav-dropdown-panel a:focus-visible{background:rgba(0,123,255,.2);transform:translateX(2px)}
+.nav-dropdown-panel .dropdown-all,.nav-dropdown-panel small,.nav-dropdown-panel .dropdown-index,.nav-dropdown-panel .dropdown-arrow{display:none!important}
+.nav-dropdown-panel a:after{content:none!important}
+.nav-dropdown-trigger .nav-chevron{display:none}
+@media(max-width:700px){
+ .nav-dropdown-panel{width:100%;min-width:0;max-width:none;left:auto;top:auto;background:rgba(8,20,42,.045);box-shadow:none}
+ .nav-dropdown-panel a{white-space:normal;padding:12px 10px}
+}
