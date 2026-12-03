@@ -254,22 +254,6 @@ html body .floating-social{left:22px!important;right:auto!important}
 @media(prefers-reduced-motion:reduce){.nav-dropdown-panel,.nav-chevron,.nav-dropdown-panel a{transition:none!important}}
 
 
-/* Shared action styling across the home page and every inner page */
-a.button,a.p-btn,a.apps-download{box-sizing:border-box;min-height:44px;border-radius:6px;transition:transform .2s ease,background .2s ease,border-color .2s ease,box-shadow .2s ease}
-a.button:focus-visible,a.p-btn:focus-visible,a.apps-download:focus-visible,.nav-dropdown-trigger:focus-visible{outline:2px solid #00C6FF;outline-offset:4px}
-a.button-primary:hover,a.p-btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(0,123,255,.25)}
-a.button-outline:hover,a.p-btn-light:hover{background:rgba(0,123,255,.08);border-color:#00C6FF}
-a.apps-download:hover{transform:translateY(-2px);border-color:#00C6FF;background:rgba(0,198,255,.12)}
-.hero-actions,.p-actions{align-items:center}
-@media(max-width:700px){
- .hero-actions,.p-actions{width:100%;align-items:stretch}
- .hero-actions .button,.p-actions .p-btn{width:100%;min-height:48px}
- .inner-cta{align-items:flex-start;flex-direction:column}
- .inner-cta .button{width:100%;justify-content:center}
- .apps-feedback-row{align-items:flex-start;flex-direction:column}
- .apps-feedback-row .button{width:100%;justify-content:center}
-}
-
 
 /* Compact name-only hover popups requested for Products and Google Play */
 .nav-dropdown-panel{width:max-content;min-width:205px;max-width:260px;padding:6px;left:-12px;top:calc(100% - 2px);border-radius:9px;background:rgba(8,20,42,.98);box-shadow:0 15px 38px rgba(0,0,0,.24)}
