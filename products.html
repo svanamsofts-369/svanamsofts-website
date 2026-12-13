@@ -31,9 +31,9 @@ body.cq-page{background:#f5f8fc;color:#10213e}.cq-page .site-header{background:r
 .cq-form{background:#fff;color:#10213e;padding:25px;border-radius:12px;display:grid;gap:12px}.cq-form h3{font-size:20px;margin:0 0 3px;color:#0b1f44}.cq-form label{font-size:11px;font-weight:700;color:#41536c}.cq-form input,.cq-form select,.cq-form textarea{width:100%;margin-top:6px;border:1px solid #d5e0eb;border-radius:6px;padding:12px;font:12px 'Manrope',sans-serif;background:#fbfdff;color:#172b4d}.cq-form textarea{min-height:85px;resize:vertical}.cq-form button{border:0;cursor:pointer;justify-content:center}.cq-form small{font-size:10px;line-height:1.6;color:#748399}
 .cq-footnote{font-size:10px;color:#728096;line-height:1.7;margin-top:18px}.cq-float{position:fixed;right:20px;bottom:22px;z-index:9999;display:flex;align-items:center;gap:10px;background:#16a34a;color:white;padding:13px 17px;border-radius:999px;box-shadow:0 8px 28px #092b1c55;font-size:12px;font-weight:800}.cq-float:hover{transform:translateY(-2px)}.cq-float span{font-size:18px}.cq-page .footer{margin-top:0}
 @media(max-width:850px){.cq-grid,.cq-story,.cq-contact{grid-template-columns:1fr}.cq-hero-photo,.cq-hero-photo img{height:350px;min-height:350px}.cq-section-head{display:block}.cq-section-head p{margin-top:14px}.cq-cards{grid-template-columns:1fr 1fr}.cq-flow{grid-template-columns:1fr 1fr}.cq-contact{padding:30px}}
-@media(max-width:560px){.cq-wrap{width:90%}.cq-hero{padding:58px 0}.cq-hero h1{font-size:46px}.cq-cards,.cq-flow{grid-template-columns:1fr}.cq-section{padding:58px 0}.cq-story img{height:260px}.cq-contact{padding:22px}.cq-form{padding:19px}.cq-float{right:12px;bottom:13px;padding:12px 15px}}
+@media(max-width:560px){.cq-hero-video{padding:48px 0 24px}.cq-hero-video-frame{width:100%;border-radius:0}.cq-hero-video-frame video{max-height:52vh}.cq-wrap{width:90%}.cq-hero{padding:58px 0}.cq-hero h1{font-size:46px}.cq-cards,.cq-flow{grid-template-columns:1fr}.cq-section{padding:58px 0}.cq-story img{height:260px}.cq-contact{padding:22px}.cq-form{padding:19px}.cq-float{right:12px;bottom:13px;padding:12px 15px}}
 
-.cq-video-section{background:#f5f8fc}.cq-video-frame{overflow:hidden;border-radius:16px;background:#071a3a;box-shadow:0 22px 60px #102a4330;border:1px solid #dce5f0}.cq-video-frame video{display:block;width:100%;max-height:680px;aspect-ratio:16/9;object-fit:contain;background:#071a3a}.cq-video-section .cq-footnote a{color:#087fca;font-weight:700}
+.cq-hero-video{padding:64px 0 30px}.cq-hero-intro{max-width:900px;margin:0 auto 34px;text-align:center}.cq-hero-intro .cq-lede{margin:0 auto}.cq-hero-intro .cq-actions{justify-content:center}.cq-hero-video-frame{width:min(1440px,96vw);margin:0 auto;overflow:hidden;border:1px solid #ffffff35;border-radius:14px;background:#020b1c;box-shadow:0 28px 85px #0008}.cq-hero-video-frame video{display:block;width:100%;height:auto;max-height:78vh;aspect-ratio:16/9;object-fit:contain;background:#020b1c}.cq-hero-video-caption{text-align:center;color:#b8c9df;font:10px 'DM Mono',monospace;letter-spacing:1.2px;text-transform:uppercase;margin:16px 0 0}
 </style>
 </head>
 <body class="cq-page">
@@ -50,29 +50,23 @@ body.cq-page{background:#f5f8fc;color:#10213e}.cq-page .site-header{background:r
 <a href="solutions.html">Solutions</a><a href="about.html">About</a><a class="nav-cta nav-finance" href="https://finance.svanamsofts.com/" target="_blank" rel="noopener noreferrer">Family Finance <span>↗</span></a><a class="nav-cta" href="#clinicqueue-contact">Contact us <span>↗</span></a>
 </nav></header>
 <main id="main-content"><span id="top" class="top-anchor" aria-hidden="true"></span>
-<section class="cq-hero"><div class="cq-wrap cq-grid"><div>
-<div class="cq-kicker">SVANAMSOFTS PRESENTS · CLINICQUEUE</div>
-<h1>Your clinic.<br><em>In your pocket.</em></h1>
-<p class="cq-lede">A clinic visit should feel easier before a patient even leaves home. ClinicQueue helps people check clinic-shared availability, send appointment requests and follow the status information their clinic provides — from wherever they are.</p>
-<div class="cq-actions"><a class="cq-btn cq-primary" href="#clinicqueue-contact">Book a product demo ↗</a><a class="cq-btn cq-secondary" href="#out-of-city">Why it matters for travellers ↓</a></div>
-<div class="cq-note">ONE CONNECTED EXPERIENCE · CLINIC TEAMS AND PATIENTS</div></div>
-<div class="cq-hero-photo"><img src="https://images.unsplash.com/photo-1758874960877-1a579d6c159e?auto=format&fit=crop&w=1600&q=85" alt="Family at home using a smartphone together"><div class="cq-photo-caption"><b>More clarity before the journey.</b>Clinic information and appointment steps, accessible from a patient's phone.</div></div>
-</div></section>
-<section class="cq-section cq-video-section" aria-labelledby="cq-video-title">
+<section class="cq-hero cq-hero-video">
   <div class="cq-wrap">
-    <div class="cq-kicker">SEE CLINICQUEUE IN ACTION</div>
-    <div class="cq-section-head">
-      <h2 id="cq-video-title">A simpler way to plan<br><em>the clinic visit.</em></h2>
-      <p>Watch the ClinicQueue introduction from SVANAMSOFTS.</p>
+    <div class="cq-hero-intro">
+      <div class="cq-kicker">SVANAMSOFTS PRESENTS · CLINICQUEUE</div>
+      <h1>Your clinic.<br><em>In your pocket.</em></h1>
+      <p class="cq-lede">A clinic visit should feel easier before a patient even leaves home. ClinicQueue helps people check clinic-shared availability, send appointment requests and follow the status information their clinic provides — from wherever they are.</p>
+      <div class="cq-actions"><a class="cq-btn cq-primary" href="#clinicqueue-contact">Book a product demo ↗</a><a class="cq-btn cq-secondary" href="#out-of-city">Why it matters for travellers ↓</a></div>
+      <div class="cq-note">ONE CONNECTED EXPERIENCE · CLINIC TEAMS AND PATIENTS</div>
     </div>
-    <div class="cq-video-frame">
-      <video controls playsinline preload="metadata" poster="https://images.unsplash.com/photo-1758874960877-1a579d6c159e?auto=format&fit=crop&w=1600&q=85" aria-label="ClinicQueue promotional video">
-        <source src="Screen-Recording.mp4" type="video/mp4">
-        Your browser does not support HTML video. Please use the video link below.
-      </video>
-    </div>
-    <p class="cq-footnote"><a href="Screen-Recording.mp4" target="_blank" rel="noopener">Open the ClinicQueue video in a new tab ↗</a></p>
   </div>
+  <div class="cq-hero-video-frame">
+    <video controls playsinline preload="metadata" poster="https://images.unsplash.com/photo-1758874960877-1a579d6c159e?auto=format&fit=crop&w=2000&q=85" aria-label="ClinicQueue promotional video">
+      <source src="Screen-Recording.mp4" type="video/mp4">
+      Your browser does not support HTML video. <a href="Screen-Recording.mp4">Open the ClinicQueue video</a>.
+    </video>
+  </div>
+  <div class="cq-wrap"><p class="cq-hero-video-caption">Watch the ClinicQueue introduction · A product by SVANAMSOFTS</p></div>
 </section>
 <section class="cq-section cq-soft" id="out-of-city"><div class="cq-wrap"><div class="cq-kicker">01 / A STORY MANY FAMILIES KNOW</div><div class="cq-section-head"><h2>A long journey to the clinic<br><em>shouldn't begin with guesswork.</em></h2><p>Especially when the patient is travelling from another town, a little information in advance can make planning the visit easier.</p></div>
 <div class="cq-story"><img src="https://images.unsplash.com/photo-1758691463607-c1220b77aaaa?auto=format&fit=crop&w=1600&q=85" alt="Doctor using a mobile phone in his clinic office"><div class="cq-story-copy"><h3>Imagine a patient travelling from out of town.</h3><p>Ravi lives in a nearby village. His specialist clinic is in the city, so a visit means arranging transport, taking time away from work and often bringing a family member along. Before leaving, he wants to know whether the clinic is open, how to request an appointment and whether the clinic has shared any queue or appointment update.</p><p>With ClinicQueue, Ravi can check the information the clinic has published and send an appointment request from his phone. Before setting out, he can review the status information the clinic makes available. That can reduce avoidable uncertainty and help him plan the trip with greater confidence.</p><p class="cq-disclaimer">Illustrative patient story. ClinicQueue does not guarantee appointment acceptance, clinic availability or waiting time. Patients should follow the clinic's confirmation and contact instructions.</p></div></div>
