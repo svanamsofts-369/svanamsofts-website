@@ -4,169 +4,93 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0B1F44">
-<meta name="description" content="ClinicQueue by SvanamSOFTS helps clinics share availability, receive online appointment requests and give patients a clearer view of appointment and queue status.">
-<meta property="og:title" content="ClinicQueue — A clearer clinic visit | SvanamSOFTS">
-<meta property="og:description" content="A simpler way for clinics and patients to stay informed about availability, appointment requests and queue status.">
+<meta name="description" content="ClinicQueue puts clinic information in a patient's pocket. Check clinic availability, request appointments and follow clinic-shared status before travelling — especially useful for patients coming from out of town.">
+<meta property="og:title" content="ClinicQueue — Your clinic, in your pocket | SvanamSOFTS">
+<meta property="og:description" content="A more convenient clinic visit for local and out-of-city patients.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://svanamsofts.com/products.html">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://svanamsofts.com/products.html">
-<title>ClinicQueue — A clearer clinic visit | SvanamSOFTS</title>
+<meta property="og:url" content="https://www.svanamsofts.com/products.html">
+<link rel="canonical" href="https://www.svanamsofts.com/products.html">
+<title>ClinicQueue — Your clinic, in your pocket | SvanamSOFTS</title>
 <link rel="icon" type="image/png" href="assets/brand/official-app-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <style>
-body.cq-page{background:#f5f7fa;color:#10213e}
-.cq-page .site-header{background:rgba(255,255,255,.96);border-bottom:1px solid #dce5f0}
-.cq-page .nav a{color:#33435c}.cq-page .nav .nav-cta{color:#fff}
-.cq-wrap{width:min(1160px,88%);margin:auto}
-.cq-hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(circle at 80% 30%,#00c6ff2b,transparent 28%),linear-gradient(125deg,#071a3a,#0b1f44 65%,#123b70);padding:92px 0 84px}
-.cq-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center}
-.cq-kicker{font:10px 'DM Mono',monospace;letter-spacing:1.8px;text-transform:uppercase;color:#70dfff}
-.cq-hero h1{font-size:clamp(48px,6vw,78px);line-height:1.02;letter-spacing:-.07em;margin:24px 0}
-.cq-hero h1 em{font-style:normal;color:#70dfff}
-.cq-lede{max-width:580px;color:#d3dfef;font-size:16px;line-height:1.85}
-.cq-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
-.cq-btn{display:inline-flex;align-items:center;gap:12px;padding:15px 20px;font-size:12px;font-weight:800;border-radius:5px}
-.cq-primary{background:linear-gradient(100deg,#007bff,#00a6ff);color:white}
-.cq-secondary{border:1px solid #ffffff66;color:white}
-.cq-note{margin-top:26px;color:#b8c9df;font:9px 'DM Mono',monospace;letter-spacing:1px}
-.cq-preview{background:#f8fbff;border:1px solid #ffffff55;border-radius:16px;padding:20px;color:#10213e;box-shadow:0 30px 90px #0006}
-.cq-preview-top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e3ebf5;padding-bottom:14px;font-size:11px;font-weight:800}
-.cq-preview-tag{font:8px 'DM Mono',monospace;color:#14734e;background:#e4f7ed;padding:7px 9px;border-radius:20px}
-.cq-preview h2{font-size:23px;letter-spacing:-1px;margin:20px 0 4px}
-.cq-preview-sub{font-size:10px;color:#738198;margin-bottom:18px}
-.cq-state{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid #e4ebf3;border-radius:9px;padding:13px;margin:9px 0;font-size:11px}
-.cq-dot{width:9px;height:9px;border-radius:50%;background:#16a36a;flex:none}
-.cq-state small{display:block;color:#718097;font-size:9px;margin-top:4px}
-.cq-state b{margin-left:auto;color:#14734e;font-size:9px}
-.cq-preview-foot{font-size:9px;color:#7c899d;line-height:1.6;margin:15px 2px 0}
-.cq-section{padding:86px 0}
-.cq-soft{background:#fff}
-.cq-section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin:20px 0 42px}
-.cq-section-head h2{font-size:clamp(34px,4.5vw,55px);line-height:1.08;letter-spacing:-.06em;margin:0;color:#0b1f44}
-.cq-section-head h2 em{font-style:normal;color:#007bff}
-.cq-section-head p{max-width:390px;color:#65748b;font-size:13px;line-height:1.9;margin:0}
-.cq-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.cq-card{background:#fff;border:1px solid #dce5f0;border-radius:10px;padding:26px;min-height:210px}
-.cq-soft .cq-card{background:#f8fbff}
-.cq-num{font:9px 'DM Mono',monospace;color:#007bff;letter-spacing:1px}
-.cq-card h3{font-size:17px;margin:25px 0 10px;color:#0b1f44}
-.cq-card p{font-size:12px;line-height:1.85;color:#65748b;margin:0}
-.cq-flow{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.cq-step{border-top:2px solid #007bff;padding-top:18px}
-.cq-step b{font:10px 'DM Mono',monospace;color:#007bff}
-.cq-step h3{font-size:15px;margin:20px 0 8px;color:#0b1f44}
-.cq-step p{font-size:11px;line-height:1.8;color:#65748b}
-.cq-callout{background:#0b1f44;color:#fff;padding:54px;border-radius:12px;display:flex;justify-content:space-between;align-items:center;gap:30px}
-.cq-callout h2{font-size:clamp(30px,4vw,46px);letter-spacing:-.06em;margin:10px 0}
-.cq-callout p{font-size:12px;line-height:1.8;color:#c5d4e8;max-width:560px;margin:0}
-.cq-callout .cq-kicker{color:#70dfff}
-.cq-callout a{white-space:nowrap}
-.cq-footnote{font-size:10px;color:#728096;line-height:1.7;margin-top:22px}
-.cq-page .contact-details{margin-top:0}
-@media(max-width:850px){.cq-grid{grid-template-columns:1fr}.cq-preview{max-width:560px}.cq-section-head{display:block}.cq-section-head p{margin-top:16px}.cq-cards{grid-template-columns:1fr 1fr}.cq-flow{grid-template-columns:1fr 1fr}.cq-callout{padding:34px;display:block}.cq-callout a{margin-top:24px}}
-@media(max-width:560px){.cq-wrap{width:88%}.cq-hero{padding:66px 0}.cq-hero h1{font-size:47px}.cq-cards,.cq-flow{grid-template-columns:1fr}.cq-section{padding:64px 0}.cq-preview{padding:14px}.cq-callout{padding:27px}.cq-page .site-header{padding:0 5%}}
+body.cq-page{background:#f5f8fc;color:#10213e}.cq-page .site-header{background:rgba(255,255,255,.97);border-bottom:1px solid #dce5f0}.cq-page .nav a{color:#33435c}.cq-page .nav .nav-cta{color:#fff}
+.cq-wrap{width:min(1160px,90%);margin:auto}.cq-hero{color:#fff;background:radial-gradient(circle at 80% 25%,#00c6ff30,transparent 28%),linear-gradient(125deg,#071a3a,#0b1f44 65%,#123b70);padding:82px 0 76px}
+.cq-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:48px;align-items:center}.cq-kicker{font:10px 'DM Mono',monospace;letter-spacing:1.7px;text-transform:uppercase;color:#0785c9}
+.cq-hero .cq-kicker{color:#70dfff}.cq-hero h1{font-size:clamp(45px,6vw,76px);line-height:1.03;letter-spacing:-.07em;margin:22px 0}.cq-hero h1 em{font-style:normal;color:#70dfff}.cq-lede{max-width:590px;color:#d3dfef;font-size:16px;line-height:1.85}
+.cq-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.cq-btn{display:inline-flex;align-items:center;gap:10px;padding:14px 19px;font-size:12px;font-weight:800;border-radius:6px}.cq-primary{background:linear-gradient(100deg,#007bff,#00a6ff);color:#fff}.cq-secondary{border:1px solid #ffffff70;color:#fff}.cq-note{margin-top:22px;color:#b8c9df;font:9px 'DM Mono',monospace;letter-spacing:1px}
+.cq-hero-photo{position:relative;min-height:420px;border-radius:18px;overflow:hidden;box-shadow:0 28px 75px #0006}.cq-hero-photo img{width:100%;height:420px;object-fit:cover;display:block}.cq-photo-caption{position:absolute;left:18px;right:18px;bottom:18px;padding:17px 19px;border-radius:10px;background:#071a3be8;color:white;font-size:12px;line-height:1.6}.cq-photo-caption b{display:block;font-size:15px;margin-bottom:4px}
+.cq-section{padding:78px 0}.cq-soft{background:#fff}.cq-section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin:18px 0 35px}.cq-section-head h2{font-size:clamp(32px,4.4vw,53px);line-height:1.08;letter-spacing:-.06em;margin:0;color:#0b1f44}.cq-section-head h2 em{font-style:normal;color:#087fca}.cq-section-head p{max-width:450px;color:#65748b;font-size:13px;line-height:1.9;margin:0}
+.cq-story{display:grid;grid-template-columns:.9fr 1.1fr;gap:36px;align-items:center}.cq-story img{width:100%;height:350px;object-fit:cover;border-radius:14px}.cq-story-copy h3{font-size:25px;line-height:1.25;letter-spacing:-.04em;color:#0b1f44;margin:0 0 14px}.cq-story-copy p{font-size:13px;line-height:1.9;color:#5f7088}.cq-story-copy .cq-disclaimer{font-size:10px;color:#8491a3}
+.cq-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.cq-card{background:#fff;border:1px solid #dce5f0;border-radius:11px;padding:24px;min-height:190px}.cq-soft .cq-card{background:#f7faff}.cq-num{font:9px 'DM Mono',monospace;color:#087fca;letter-spacing:1px}.cq-card h3{font-size:17px;margin:20px 0 9px;color:#0b1f44}.cq-card p{font-size:12px;line-height:1.85;color:#65748b;margin:0}
+.cq-flow{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.cq-step{border-top:2px solid #087fca;padding-top:17px}.cq-step b{font:10px 'DM Mono',monospace;color:#087fca}.cq-step h3{font-size:15px;margin:17px 0 8px;color:#0b1f44}.cq-step p{font-size:11px;line-height:1.8;color:#65748b}
+.cq-contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:38px;align-items:start;background:#0b1f44;color:#fff;padding:44px;border-radius:15px}.cq-contact h2{font-size:clamp(30px,4vw,45px);line-height:1.08;letter-spacing:-.06em;margin:12px 0}.cq-contact p{font-size:12px;line-height:1.85;color:#c5d4e8}.cq-contact .cq-kicker{color:#70dfff}.cq-contact a{color:#70dfff}
+.cq-form{background:#fff;color:#10213e;padding:25px;border-radius:12px;display:grid;gap:12px}.cq-form h3{font-size:20px;margin:0 0 3px;color:#0b1f44}.cq-form label{font-size:11px;font-weight:700;color:#41536c}.cq-form input,.cq-form select,.cq-form textarea{width:100%;margin-top:6px;border:1px solid #d5e0eb;border-radius:6px;padding:12px;font:12px 'Manrope',sans-serif;background:#fbfdff;color:#172b4d}.cq-form textarea{min-height:85px;resize:vertical}.cq-form button{border:0;cursor:pointer;justify-content:center}.cq-form small{font-size:10px;line-height:1.6;color:#748399}
+.cq-footnote{font-size:10px;color:#728096;line-height:1.7;margin-top:18px}.cq-float{position:fixed;right:20px;bottom:22px;z-index:9999;display:flex;align-items:center;gap:10px;background:#16a34a;color:white;padding:13px 17px;border-radius:999px;box-shadow:0 8px 28px #092b1c55;font-size:12px;font-weight:800}.cq-float:hover{transform:translateY(-2px)}.cq-float span{font-size:18px}.cq-page .footer{margin-top:0}
+@media(max-width:850px){.cq-grid,.cq-story,.cq-contact{grid-template-columns:1fr}.cq-hero-photo,.cq-hero-photo img{height:350px;min-height:350px}.cq-section-head{display:block}.cq-section-head p{margin-top:14px}.cq-cards{grid-template-columns:1fr 1fr}.cq-flow{grid-template-columns:1fr 1fr}.cq-contact{padding:30px}}
+@media(max-width:560px){.cq-wrap{width:90%}.cq-hero{padding:58px 0}.cq-hero h1{font-size:46px}.cq-cards,.cq-flow{grid-template-columns:1fr}.cq-section{padding:58px 0}.cq-story img{height:260px}.cq-contact{padding:22px}.cq-form{padding:19px}.cq-float{right:12px;bottom:13px;padding:12px 15px}}
 </style>
 </head>
 <body class="cq-page">
 <a class="skip-link" href="#main-content">Skip to content</a>
 <header class="site-header">
-    <a class="brand" href="#top" aria-label="SVANAMSOFTS home"><img class="brand-logo" src="assets/brand/official-wordmark.png" alt="SVANAMSOFTS — Technology that moves business forward." width="1450" height="265"></a>
-    <button class="menu-toggle" type="button" aria-label="Open menu" aria-controls="primary-navigation" aria-expanded="false"><i></i><i></i></button>
-    <nav class="nav" id="primary-navigation">
+<a class="brand" href="index.html#top" aria-label="SVANAMSOFTS home"><img class="brand-logo" src="assets/brand/official-wordmark.png" alt="SVANAMSOFTS — Technology that moves business forward." width="1450" height="265"></a>
+<button class="menu-toggle" type="button" aria-label="Open menu" aria-controls="primary-navigation" aria-expanded="false"><i></i><i></i></button>
+<nav class="nav" id="primary-navigation">
 <a href="index.html#capabilities">What we build</a>
-<div class="nav-dropdown">
-<button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">Products <span class="nav-chevron">⌄</span></button>
-<div class="nav-dropdown-panel" role="menu" aria-label="Products">
-<a role="menuitem" href="products.html"><b>CLINICQUEUE</b></a>
-</div>
-</div>
-<div class="nav-dropdown">
-<button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">Google Play <span class="nav-chevron">⌄</span></button>
-<div class="nav-dropdown-panel nav-apps-panel" role="menu" aria-label="Google Play apps">
-<a role="menuitem" href="https://play.google.com/apps/internaltest/4700738949442205186" target="_blank" rel="noopener noreferrer"><b>GRAPE CULTIVATION</b></a>
-<a role="menuitem" href="https://play.google.com/apps/internaltest/4701044544759670213" target="_blank" rel="noopener noreferrer"><b>PAISA PAISA</b></a>
-<a role="menuitem" href="https://play.google.com/apps/internaltest/4701648714002691126" target="_blank" rel="noopener noreferrer"><b>CHAKKA</b></a>
-<a role="menuitem" href="https://play.google.com/apps/internaltest/4700890977836373139" target="_blank" rel="noopener noreferrer"><b>SCIENCE AI TEACHER</b></a>
-<a role="menuitem" href="https://play.google.com/apps/internaltest/4699864897309741347" target="_blank" rel="noopener noreferrer"><b>MATHS AI TEACHER</b></a>
-
-</div>
-</div>
-<a href="solutions.html">Solutions</a>
-<a href="about.html">About</a>
-<a class="nav-cta nav-finance" href="https://finance.svanamsofts.com/" target="_blank" rel="noopener noreferrer">Family Finance <span>↗</span></a>
-<a class="nav-cta" href="index.html#contact">Start a conversation <span>↗</span></a>
-</nav>
-  </header>
+<div class="nav-dropdown"><button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">Products <span class="nav-chevron">⌄</span></button><div class="nav-dropdown-panel" role="menu" aria-label="Products"><a role="menuitem" href="products.html"><b>CLINICQUEUE</b></a></div></div>
+<div class="nav-dropdown"><button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">Google Play <span class="nav-chevron">⌄</span></button><div class="nav-dropdown-panel nav-apps-panel" role="menu" aria-label="Google Play apps">
+<a role="menuitem" href="https://play.google.com/apps/internaltest/4700738949442205186" target="_blank" rel="noopener noreferrer"><b>GRAPE CULTIVATION</b></a><a role="menuitem" href="https://play.google.com/apps/internaltest/4701044544759670213" target="_blank" rel="noopener noreferrer"><b>PAISA PAISA</b></a><a role="menuitem" href="https://play.google.com/apps/internaltest/4701648714002691126" target="_blank" rel="noopener noreferrer"><b>CHAKKA</b></a><a role="menuitem" href="https://play.google.com/apps/internaltest/4700890977836373139" target="_blank" rel="noopener noreferrer"><b>SCIENCE AI TEACHER</b></a><a role="menuitem" href="https://play.google.com/apps/internaltest/4699864897309741347" target="_blank" rel="noopener noreferrer"><b>MATHS AI TEACHER</b></a>
+</div></div>
+<a href="solutions.html">Solutions</a><a href="about.html">About</a><a class="nav-cta nav-finance" href="https://finance.svanamsofts.com/" target="_blank" rel="noopener noreferrer">Family Finance <span>↗</span></a><a class="nav-cta" href="#clinicqueue-contact">Contact us <span>↗</span></a>
+</nav></header>
 <main id="main-content"><span id="top" class="top-anchor" aria-hidden="true"></span>
-<section class="cq-hero">
-<div class="cq-wrap cq-grid">
-<div>
-<div class="cq-kicker">SVANAMSOFTS / CLINIC TECHNOLOGY</div>
-<h1>ClinicQueue.<br><em>A clearer clinic visit.</em></h1>
-<p class="cq-lede">Help patients check clinic availability, send appointment requests and follow appointment or queue status — while giving clinics a more organised way to coordinate the patient journey.</p>
-<div class="cq-actions"><a class="cq-btn cq-primary" href="#clinicqueue-contact">Explore ClinicQueue <span>↗</span></a><a class="cq-btn cq-secondary" href="#how-it-works">See how it works <span>↓</span></a></div>
-<div class="cq-note">FOR CLINICS · FOR RECEPTION TEAMS · FOR PATIENTS</div>
-</div>
-<div class="cq-preview" aria-label="Illustrative ClinicQueue interface preview">
-<div class="cq-preview-top"><span>CLINICQUEUE <small style="display:block;color:#7a8ba2;font-weight:500;margin-top:4px">PATIENT VIEW · CONCEPT</small></span><span class="cq-preview-tag">ILLUSTRATIVE</span></div>
-<h2>Before you visit</h2><div class="cq-preview-sub">A simple view of clinic information</div>
-<div class="cq-state"><span class="cq-dot"></span><span>Clinic availability<small>Check the clinic's published status</small></span><b>STATUS</b></div>
-<div class="cq-state"><span class="cq-dot" style="background:#007bff"></span><span>Appointment request<small>Send a request to the clinic</small></span><b>REQUEST</b></div>
-<div class="cq-state"><span class="cq-dot" style="background:#00a6ff"></span><span>Queue information<small>Review the status shared by the clinic</small></span><b>STATUS</b></div>
-<p class="cq-preview-foot">Illustrative concept only. This is not a live clinic, patient record or real-time status feed.</p>
-</div>
-</div>
-</section>
-<section class="cq-section cq-soft">
-<div class="cq-wrap">
-<div class="cq-kicker">01 / THE PATIENT JOURNEY</div>
-<div class="cq-section-head"><h2>Less uncertainty<br><em>before the visit.</em></h2><p>ClinicQueue brings key visit information into one patient-facing experience, so people can check what the clinic has shared before making the trip.</p></div>
-<div class="cq-cards">
-<article class="cq-card"><span class="cq-num">01 / CHECK</span><h3>Check clinic availability</h3><p>See the clinic's published availability or status before deciding when to visit.</p></article>
-<article class="cq-card"><span class="cq-num">02 / REQUEST</span><h3>Send an appointment request</h3><p>Submit an online appointment request for the clinic to review and manage.</p></article>
-<article class="cq-card"><span class="cq-num">03 / FOLLOW</span><h3>View appointment and queue status</h3><p>Check the appointment or queue information made available by the clinic. Information refreshes periodically.</p></article>
-</div>
-</div>
-</section>
-<section class="cq-section">
-<div class="cq-wrap">
-<div class="cq-kicker">02 / FOR CLINICS</div>
-<div class="cq-section-head"><h2>A more organised<br><em>way to coordinate.</em></h2><p>Give your team a shared workflow for patient requests and the status information patients need before visiting.</p></div>
-<div class="cq-cards">
-<article class="cq-card"><span class="cq-num">CLINIC STATUS</span><h3>Share availability</h3><p>Update the clinic status so patients can check the information your clinic chooses to publish.</p></article>
-<article class="cq-card"><span class="cq-num">APPOINTMENTS</span><h3>Review requests</h3><p>Receive online appointment requests and manage them through the clinic workflow.</p></article>
-<article class="cq-card"><span class="cq-num">PAYMENT OPTION</span><h3>Optional UPI advance-payment handling</h3><p>Support an advance-payment step where the clinic chooses to use it. Payment arrangements remain subject to the clinic's own process.</p></article>
-</div>
-<p class="cq-footnote">ClinicQueue provides information and workflow support. Clinics remain responsible for confirming appointments, maintaining accurate status information and communicating any changes to patients.</p>
-</div>
-</section>
-<section class="cq-section cq-soft" id="how-it-works">
-<div class="cq-wrap">
-<div class="cq-kicker">03 / HOW IT WORKS</div>
-<div class="cq-section-head"><h2>From checking<br><em>to visiting.</em></h2><p>A straightforward flow connects the information shared by the clinic with the steps a patient can take.</p></div>
-<div class="cq-flow">
-<div class="cq-step"><b>STEP 01</b><h3>Clinic updates information</h3><p>The clinic shares its availability and relevant patient-facing information.</p></div>
-<div class="cq-step"><b>STEP 02</b><h3>Patient checks and requests</h3><p>The patient checks the published status and can send an appointment request.</p></div>
-<div class="cq-step"><b>STEP 03</b><h3>Clinic manages the request</h3><p>The clinic reviews the request and manages appointment information.</p></div>
-<div class="cq-step"><b>STEP 04</b><h3>Patient checks status</h3><p>The patient can review the appointment or queue status shared by the clinic. Updates refresh periodically.</p></div>
-</div>
-</div>
-</section>
-<section class="cq-section" id="clinicqueue-contact">
-<div class="cq-wrap">
-<div class="cq-callout">
-<div><div class="cq-kicker">SVANAMSOFTS / CLINICQUEUE</div><h2>See whether ClinicQueue<br>fits your clinic.</h2><p>Tell us a little about your clinic and what you want to improve. Contact SvanamSOFTS to discuss a product walkthrough and suitability.</p></div>
-<a class="cq-btn cq-primary" href="mailto:svanamsofts@gmail.com?subject=ClinicQueue%20product%20enquiry">Enquire about ClinicQueue <span>↗</span></a>
-</div>
-<p class="cq-footnote">Product capabilities and availability may depend on the clinic's setup and configuration. A product discussion can confirm the workflow appropriate for your clinic.</p>
-</div>
-</section>
+<section class="cq-hero"><div class="cq-wrap cq-grid"><div>
+<div class="cq-kicker">SVANAMSOFTS PRESENTS · CLINICQUEUE</div>
+<h1>Your clinic.<br><em>In your pocket.</em></h1>
+<p class="cq-lede">A clinic visit should feel easier before a patient even leaves home. ClinicQueue helps people check clinic-shared availability, send appointment requests and follow the status information their clinic provides — from wherever they are.</p>
+<div class="cq-actions"><a class="cq-btn cq-primary" href="#clinicqueue-contact">Book a product demo ↗</a><a class="cq-btn cq-secondary" href="#out-of-city">Why it matters for travellers ↓</a></div>
+<div class="cq-note">ONE CONNECTED EXPERIENCE · CLINIC TEAMS AND PATIENTS</div></div>
+<div class="cq-hero-photo"><img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1100&q=85" alt="Doctor speaking with a patient during a consultation"><div class="cq-photo-caption"><b>More clarity before the journey.</b>Clinic information and appointment steps, accessible from a patient's phone.</div></div>
+</div></section>
+<section class="cq-section cq-soft" id="out-of-city"><div class="cq-wrap"><div class="cq-kicker">01 / A STORY MANY FAMILIES KNOW</div><div class="cq-section-head"><h2>A long journey to the clinic<br><em>shouldn't begin with guesswork.</em></h2><p>Especially when the patient is travelling from another town, a little information in advance can make planning the visit easier.</p></div>
+<div class="cq-story"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=85" alt="Person using a smartphone while planning a journey"><div class="cq-story-copy"><h3>Imagine a patient travelling from out of town.</h3><p>Ravi lives in a nearby village. His specialist clinic is in the city, so a visit means arranging transport, taking time away from work and often bringing a family member along. Before leaving, he wants to know whether the clinic is open, how to request an appointment and whether the clinic has shared any queue or appointment update.</p><p>With ClinicQueue, Ravi can check the information the clinic has published and send an appointment request from his phone. Before setting out, he can review the status information the clinic makes available. That can reduce avoidable uncertainty and help him plan the trip with greater confidence.</p><p class="cq-disclaimer">Illustrative patient story. ClinicQueue does not guarantee appointment acceptance, clinic availability or waiting time. Patients should follow the clinic's confirmation and contact instructions.</p></div></div>
+</div></section>
+<section class="cq-section"><div class="cq-wrap"><div class="cq-kicker">02 / THE PATIENT POCKET</div><div class="cq-section-head"><h2>Useful clinic information,<br><em>wherever life takes you.</em></h2><p>Designed around the practical questions patients ask before travelling to a clinic or planning their day.</p></div><div class="cq-cards">
+<article class="cq-card"><span class="cq-num">01 / CHECK</span><h3>Check clinic availability</h3><p>View the clinic's published availability or status before making the journey.</p></article>
+<article class="cq-card"><span class="cq-num">02 / REQUEST</span><h3>Request an appointment</h3><p>Send an online appointment request for the clinic team to review and respond to.</p></article>
+<article class="cq-card"><span class="cq-num">03 / FOLLOW</span><h3>Follow shared status</h3><p>Review appointment or queue information made available by the clinic. Information refreshes periodically.</p></article>
+</div></div></section>
+<section class="cq-section cq-soft"><div class="cq-wrap cq-story"><div class="cq-story-copy"><div class="cq-kicker">03 / FOR THE CLINIC TEAM</div><h3>Better-informed patients. A clearer front-desk workflow.</h3><p>ClinicQueue gives clinics a digital way to publish selected patient-facing information, receive appointment requests and share status updates. Your team remains in control of appointment confirmation and the information patients see.</p><p>For patients travelling from outside the city, this simple access can be particularly valuable: they can check the clinic's shared information before committing to the trip.</p></div><img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&w=1000&q=85" alt="Healthcare professionals coordinating patient care in a clinic"></div></section>
+<section class="cq-section"><div class="cq-wrap"><div class="cq-kicker">04 / HOW IT WORKS</div><div class="cq-section-head"><h2>From the patient's phone<br><em>to the clinic front desk.</em></h2><p>A simple flow that keeps clinic-published information and patient requests connected.</p></div><div class="cq-flow">
+<div class="cq-step"><b>STEP 01</b><h3>Clinic shares information</h3><p>The clinic publishes its availability and the patient-facing information it chooses to share.</p></div>
+<div class="cq-step"><b>STEP 02</b><h3>Patient checks before travel</h3><p>The patient reviews the available information from a phone, at home or on the way.</p></div>
+<div class="cq-step"><b>STEP 03</b><h3>Patient sends a request</h3><p>An appointment request is submitted for the clinic team to review.</p></div>
+<div class="cq-step"><b>STEP 04</b><h3>Patient follows shared status</h3><p>The patient checks the appointment or queue information the clinic makes available.</p></div>
+</div></div></section>
+<section class="cq-section cq-soft" id="clinicqueue-contact"><div class="cq-wrap"><div class="cq-contact"><div><div class="cq-kicker">05 / DEMO · ENQUIRY · PURCHASE</div><h2>Bring ClinicQueue<br>to your clinic.</h2><p>Want to see how ClinicQueue could support your clinic and its patients? Request a product demonstration or ask about purchasing and setup.</p><p><b>Website:</b> <a href="https://www.svanamsofts.com/" target="_blank" rel="noopener">www.svanamsofts.com</a><br><b>WhatsApp / Call:</b> <a href="https://wa.me/91636095674" target="_blank" rel="noopener">+91 63609 5674</a></p><p>Submitting the form opens WhatsApp with your enquiry details so you can send them directly to our team.</p></div>
+<form class="cq-form" id="cq-enquiry-form"><h3>Request a demo or buying information</h3>
+<label>Your name<input name="name" autocomplete="name" required placeholder="Enter your name"></label>
+<label>Clinic / organisation name<input name="clinic" required placeholder="Clinic name"></label>
+<label>City / town<input name="city" required placeholder="Where is your clinic located?"></label>
+<label>What are you interested in?<select name="interest" required><option value="">Choose one</option><option>Book a ClinicQueue demo</option><option>Purchase ClinicQueue</option><option>Pricing and setup details</option><option>Partnership / other enquiry</option></select></label>
+<label>Phone number<input name="phone" type="tel" autocomplete="tel" placeholder="Your contact number"></label>
+<label>Message (optional)<textarea name="message" placeholder="Tell us briefly about your clinic or requirements"></textarea></label>
+<button class="cq-btn cq-primary" type="submit">Continue to WhatsApp ↗</button><small>Your details are placed into a WhatsApp message only when you press the button. Please do not include patient medical information.</small>
+</form></div><p class="cq-footnote">Product capabilities depend on the clinic's setup and configuration. Clinic availability, appointment acceptance and queue information are managed by the clinic; no wait-time or appointment outcome is guaranteed.</p></div></section>
 </main>
+<a class="cq-float" href="https://wa.me/91636095674?text=Hello%20SvanamSOFTS%2C%20I%20am%20interested%20in%20ClinicQueue.%20Please%20share%20demo%20and%20purchase%20details." target="_blank" rel="noopener noreferrer" aria-label="Chat with SvanamSOFTS about ClinicQueue on WhatsApp"><span>◉</span> WhatsApp · 63609 5674</a>
 <footer class="footer"><a class="brand footer-brand" href="/" aria-label="SVANAMSOFTS home"><img class="brand-logo" src="assets/brand/official-wordmark.png" alt="SVANAMSOFTS — Technology that moves business forward." width="1450" height="265"></a><span>© <span id="year"></span> SVANAMSOFTS. BUILT WITH INTENTION.</span><a href="/solutions.html">SOLUTIONS</a><a href="/about.html">ABOUT</a><a href="/#contact">CONTACT</a><a href="/#top">BACK TO TOP ↑</a></footer>
 <script src="script.js"></script>
-</body>
-</html>
+<script>
+document.getElementById('cq-enquiry-form').addEventListener('submit',function(event){
+ event.preventDefault();
+ const data=new FormData(this);
+ const lines=['Hello SvanamSOFTS, I am enquiring about ClinicQueue.','Name: '+data.get('name'),'Clinic: '+data.get('clinic'),'City/Town: '+data.get('city'),'Enquiry: '+data.get('interest'),'Phone: '+(data.get('phone')||'Not provided'),'Message: '+(data.get('message')||'Not provided')];
+ window.open('https://wa.me/91636095674?text='+encodeURIComponent(lines.join('\n')),'_blank','noopener');
+});
+</script>
+</body></html>
