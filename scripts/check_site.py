@@ -51,6 +51,8 @@ for page in PAGES:
             target = path if local_path == "" else ROOT / "index.html"
         else:
             target = ROOT / local_path.lstrip("/")
+            if local_path.endswith("/"):
+                target = target / "index.html"
         if not target.is_file():
             errors.append(f"{page}: missing {kind} target {ref}")
         elif fragment and target.suffix == ".html":
