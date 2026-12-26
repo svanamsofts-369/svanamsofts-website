@@ -246,6 +246,7 @@
         'I am enquiring about PocketDental Pro.',
         '',
         'Name: ' + data.get('name'),
+        'Email: ' + data.get('email'),
         'Clinic: ' + (data.get('clinic') || 'Not provided'),
         'Mobile: ' + data.get('phone'),
         'City / town: ' + (data.get('city') || 'Not provided'),
