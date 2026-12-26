@@ -233,4 +233,29 @@
       sections.forEach(section => navObserver.observe(section));
     }
   }
+
+  // Separate WhatsApp enquiry route; the free-trial email form above remains unchanged.
+  const whatsappForm = document.getElementById('pdp-whatsapp-form');
+  if (whatsappForm) {
+    whatsappForm.addEventListener('submit', event => {
+      event.preventDefault();
+      if (!whatsappForm.reportValidity()) return;
+      const data = new FormData(whatsappForm);
+      const lines = [
+        'Hello SvanamSOFTS,',
+        'I am enquiring about PocketDental Pro.',
+        '',
+        'Name: ' + data.get('name'),
+        'Clinic: ' + (data.get('clinic') || 'Not provided'),
+        'Mobile: ' + data.get('phone'),
+        'City / town: ' + (data.get('city') || 'Not provided'),
+        '',
+        'Enquiry: ' + data.get('message')
+      ];
+      const url = 'https://wa.me/916360953674?text=' + encodeURIComponent(lines.join('\\n'));
+      const status = document.getElementById('pdp-whatsapp-status');
+      if (status) status.textContent = 'Opening WhatsApp. Review your message and press Send to contact our team.';
+      window.open(url, '_blank', 'noopener,noreferrer');
+    });
+  }
 })();
