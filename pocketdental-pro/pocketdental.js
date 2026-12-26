@@ -68,4 +68,65 @@
       window.location.href = mailto;
     });
   }
+
+  // Interactive FDI dental arch: illustrative navigation only, not a diagnostic chart.
+  const dentalTeeth = document.querySelectorAll('.pdp-dental-tooth');
+  const selectedNumber = document.getElementById('pdp-selected-number');
+  const selectedName = document.getElementById('pdp-selected-name');
+  const selectedDescription = document.getElementById('pdp-selected-description');
+  dentalTeeth.forEach(tooth => tooth.addEventListener('click', () => {
+    dentalTeeth.forEach(item => {
+      item.classList.remove('is-selected');
+      item.setAttribute('aria-pressed', 'false');
+    });
+    tooth.classList.add('is-selected');
+    tooth.setAttribute('aria-pressed', 'true');
+    if (selectedNumber) selectedNumber.textContent = tooth.dataset.tooth;
+    if (selectedName) selectedName.textContent = tooth.dataset.label || ('FDI tooth ' + tooth.dataset.tooth);
+    if (selectedDescription) selectedDescription.textContent = 'You selected FDI ' + tooth.dataset.tooth + ' — ' + (tooth.dataset.label || 'tooth reference') + '. In PocketDental Pro, tooth and surface selections are recorded within the patient clinical examination workflow.';
+  }));
+
+  // Gentle pointer parallax for desktop; disabled for touch and reduced-motion users.
+  const finePointer = window.matchMedia('(pointer:fine)').matches;
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (finePointer && !reduceMotion) {
+    const heroVisual = document.querySelector('.pdp-hero-visual');
+    if (heroVisual) {
+      heroVisual.addEventListener('pointermove', event => {
+        const rect = heroVisual.getBoundingClientRect();
+        const x = (event.clientX - rect.left) / rect.width - .5;
+        const y = (event.clientY - rect.top) / rect.height - .5;
+        heroVisual.style.setProperty('--scene-x', (x * 8).toFixed(2) + 'deg');
+        heroVisual.style.setProperty('--scene-y', (y * -6).toFixed(2) + 'deg');
+      });
+      heroVisual.addEventListener('pointerleave', () => {
+        heroVisual.style.setProperty('--scene-x', '0deg');
+        heroVisual.style.setProperty('--scene-y', '0deg');
+      });
+    }
+    document.querySelectorAll('.pdp-screen-slot').forEach(card => {
+      card.addEventListener('pointermove', event => {
+        const rect = card.getBoundingClientRect();
+        const x = (event.clientX - rect.left) / rect.width - .5;
+        const y = (event.clientY - rect.top) / rect.height - .5;
+        card.style.transform = 'perspective(1100px) rotateX(' + (-y * 5).toFixed(2) + 'deg) rotateY(' + (x * 6).toFixed(2) + 'deg) translateY(-3px)';
+      });
+      card.addEventListener('pointerleave', () => { card.style.transform = ''; });
+    });
+  }
+
+  // Highlight the current section in the colourful sticky navigation.
+  if ('IntersectionObserver' in window) {
+    const navLinks = Array.from(document.querySelectorAll('.pdp-nav a[href^="#"]'));
+    const sections = navLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+    if (sections.length) {
+      const navObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (!entry.isIntersecting) return;
+          navLinks.forEach(link => link.classList.toggle('is-active', link.getAttribute('href') === '#' + entry.target.id));
+        });
+      }, { rootMargin: '-28% 0px -62% 0px' });
+      sections.forEach(section => navObserver.observe(section));
+    }
+  }
 })();
