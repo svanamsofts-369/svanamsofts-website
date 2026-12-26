@@ -5,7 +5,7 @@ import struct
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGES = ["index.html", "about.html", "solutions.html", "products.html", "404.html"]
+PAGES = ["index.html", "about.html", "solutions.html", "products.html", "404.html", "pocketdental-pro/index.html", "pocketdental-pro/free-trial.html"]
 EXPECTED = {
     "assets/brand/official-wordmark.png": {
         "sha256": "ee886f11dedf2f3d763b1db063fd62bb34496b374acfe38d3acd656fa496fc52",
@@ -51,6 +51,8 @@ for page in PAGES:
             target = path if local_path == "" else ROOT / "index.html"
         else:
             target = ROOT / local_path.lstrip("/")
+            if local_path.endswith("/"):
+                target = target / "index.html"
         if not target.is_file():
             errors.append(f"{page}: missing {kind} target {ref}")
         elif fragment and target.suffix == ".html":

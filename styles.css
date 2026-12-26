@@ -369,3 +369,32 @@ html body .floating-social{left:22px!important;right:auto!important}
 .finance-preview-orbit{position:absolute;width:210px;height:210px;border:1px solid #00c6ff26;border-radius:50%;right:-70px;bottom:-130px}
 @media(max-width:800px){.featured-product{padding-top:78px;padding-bottom:78px}.featured-product-grid{grid-template-columns:1fr;gap:38px}.featured-product-visual{min-height:350px}.featured-product h2{font-size:clamp(42px,10vw,64px)}}
 @media(max-width:560px){.featured-product-actions{align-items:flex-start;flex-direction:column;gap:16px}.featured-product-visual{padding:18px;min-height:320px}.finance-preview-card{padding:20px}.finance-preview-top small{font-size:7px}}
+
+
+/* PocketDental Pro flagship product entry */
+.nav-pocketdental{background:linear-gradient(110deg,#087bff,#00b8ef)!important;border:0!important;border-radius:7px;color:#fff!important;padding:12px 15px!important;font-weight:800;box-shadow:0 8px 20px #007bff40}
+.nav-pocketdental span{color:#fff!important;margin-left:5px}
+.pd-home-feature{position:relative;overflow:hidden;padding:78px max(7%,calc((100% - 1260px)/2));background:radial-gradient(ellipse at 85% 50%,#174b7b,#0b1f44 55%,#07152b);border-top:1px solid #ffffff15;border-bottom:1px solid #ffffff15}
+.pd-home-feature:after{content:"";position:absolute;right:-60px;top:-145px;width:440px;height:440px;border:1px solid #56caff30;border-radius:50%;box-shadow:0 0 0 42px #56caff08,0 0 0 92px #56caff06;pointer-events:none}
+.pd-home-feature-grid{position:relative;z-index:1;display:grid;grid-template-columns:1fr .9fr;gap:9%;align-items:center;max-width:1260px;margin:auto}
+.pd-home-feature .section-kicker{color:#72ddff}
+.pd-home-feature h2{font-size:clamp(38px,5.2vw,66px);line-height:1.05;letter-spacing:-.07em;margin:22px 0;color:#fff}
+.pd-home-feature h2 em{color:#6bdeff}
+.pd-home-feature p{max-width:530px;color:#c1d5eb;font-size:13px;line-height:1.9}
+.pd-home-feature-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:24px}
+.pd-home-feature-actions a{display:inline-flex;align-items:center;padding:13px 17px;border-radius:6px;font-size:10px;font-weight:800}
+.pd-home-feature-actions .pd-home-primary{background:linear-gradient(110deg,#087bff,#00b8ef);color:#fff}
+.pd-home-feature-actions .pd-home-secondary{border:1px solid #ffffff55;color:#eef8ff}
+.pd-home-window{position:relative;padding:18px;border-radius:16px;border:1px solid #6abef05c;background:linear-gradient(145deg,#ffffff17,#ffffff08);box-shadow:0 25px 60px #0005;transform:perspective(900px) rotateY(-8deg)}
+.pd-home-window-top{display:flex;justify-content:space-between;color:#b8d9f4;font:8px 'DM Mono',monospace;letter-spacing:1px}
+.pd-home-window-body{display:grid;grid-template-columns:90px 1fr;gap:13px;margin-top:17px}
+.pd-home-sidebar{padding:14px 10px;border-radius:9px;background:#092449;display:grid;align-content:start;gap:13px}
+.pd-home-sidebar i{height:5px;border-radius:8px;background:#ffffff25}.pd-home-sidebar i:first-child{background:#00c6ff;width:90%}
+.pd-home-panel{padding:15px;background:#f9fcff;border-radius:10px;color:#183b5d}
+.pd-home-panel small{font:7px 'DM Mono',monospace;color:#8298af}
+.pd-home-panel b{display:block;font-size:13px;margin:7px 0 13px}
+.pd-home-stats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pd-home-stats span{padding:12px;background:#eaf5ff;border-radius:7px;font-size:8px;color:#44617e}
+.pd-home-stats strong{display:block;font-size:17px;color:#087bca;margin-top:6px}
+@media(max-width:1000px){.nav-pocketdental{padding:10px 11px!important;font-size:9px!important}}
+@media(max-width:700px){.pd-home-feature{padding:60px 7%}.pd-home-feature-grid{grid-template-columns:1fr;gap:36px}.pd-home-window{transform:none}.pd-home-window-body{grid-template-columns:65px 1fr}}

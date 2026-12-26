@@ -82,3 +82,13 @@ The exact owner-approved master PNGs are committed at:
 - `assets/brand/official-app-icon.png`
 
 The header and footer on all main pages use the original wordmark PNG directly in HTML. The favicon and Apple touch icon reference the original app icon PNG. The logo artwork itself is not recreated or modified.
+
+
+## PocketDental Pro product experience
+
+- Product landing page: `/pocketdental-pro/`.
+- Free-trial request page: `/pocketdental-pro/free-trial.html`.
+- Product-specific cinematic layout and scroll interactions: `pocketdental-pro/pocketdental.css` and `pocketdental-pro/pocketdental.js`.
+- Product imagery and future screenshot slots: `assets/pocketdental-pro/README.md`.
+- The current trial form prepares an email to `svanamsofts@gmail.com`; the dentist sends it from the active email address they want verified. This is a request workflow, not automated email verification or account provisioning. The SvanamSOFTS team must verify the request and issue the secure PocketDental Pro invitation. No passwords are collected or emailed by this form.
+- All new content is on `feature/pocketdental-pro-launch`; production `main` remains unchanged until approved.
