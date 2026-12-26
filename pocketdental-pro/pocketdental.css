@@ -474,3 +474,11 @@
  .pdp-preview-dialog .pdp-screen-slot{min-height:300px}
 }
 @media(prefers-reduced-motion:reduce){.pdp-role:after,.pdp-scene-photo img{transition:none!important}.pdp-preview-modal,.pdp-preview-dialog{transition:none!important}}
+
+
+/* Separate WhatsApp enquiry card on the trial page */
+.pdp-whatsapp-card{margin:0 auto 90px;max-width:760px;padding:34px;background:linear-gradient(145deg,#f4fbff,#fff);border:1px solid #cfe8f6;border-radius:18px;box-shadow:0 18px 55px #13416c12}
+.pdp-whatsapp-card .pdp-offer-chip{background:#e8fbf3;color:#176a4b;border-color:#c8efdc}
+.pdp-whatsapp-card .pdp-form-submit{background:#128c63;border-color:#128c63}
+.pdp-whatsapp-card .pdp-form-submit:hover{background:#0e7653}
+@media(max-width:700px){.pdp-whatsapp-card{margin:0 5% 60px;padding:24px}}
