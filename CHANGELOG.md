@@ -1,6 +1,9 @@
 # Changelog
 
 ## 2026-12-27
+- Updated comparison table to fit all eight columns within desktop and mobile viewports without horizontal side-scrolling; tightened responsive typography and cell spacing while preserving comparison data.
+
+## 2026-12-27
 - Refined the PocketDental Pro comparison matrix presentation with improved visual hierarchy, readable table spacing, a stronger highlighted PocketDental Pro column, responsive horizontal scrolling, and print layout. Comparison data unchanged.
 
 ## 2026-12-27
