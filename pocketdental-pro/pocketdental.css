@@ -695,3 +695,60 @@
  .pdp-compare-table tbody td{font-size:6.2px}
  .pdp-compare-mark{min-width:13px;height:15px;font-size:7px}
 }
+
+
+/* Comparison matrix: use the full available page width for all seven brands */
+.pdp-comparison{
+  width:100%;
+  max-width:none;
+  padding-left:clamp(12px,1.6vw,30px);
+  padding-right:clamp(12px,1.6vw,30px);
+}
+.pdp-comparison .pdp-section-top,
+.pdp-compare-heading,
+.pdp-compare-summary,
+.pdp-compare-legend,
+.pdp-compare-strengths,
+.pdp-compare-method,
+.pdp-compare-cta{
+  width:100%;
+  max-width:none;
+}
+.pdp-compare-table-wrap{
+  width:100%;
+  max-width:none;
+}
+.pdp-compare-scroll{
+  width:100%;
+  max-width:none;
+  overflow-x:hidden;
+}
+.pdp-compare-table{
+  width:100%;
+  max-width:none;
+  min-width:0;
+  table-layout:fixed;
+}
+.pdp-compare-table thead th:first-child,
+.pdp-compare-table tbody th[scope="row"]{
+  width:22%;
+  min-width:0;
+  max-width:22%;
+}
+.pdp-compare-table thead th:not(:first-child){
+  width:11.142857%;
+  min-width:0;
+  max-width:11.142857%;
+}
+.pdp-compare-table th,
+.pdp-compare-table td{
+  overflow-wrap:anywhere;
+  word-break:normal;
+}
+@media (min-width:1500px){
+  .pdp-compare-table th,
+  .pdp-compare-table td{padding:clamp(10px,.8vw,16px) clamp(5px,.55vw,11px)}
+  .pdp-compare-table thead th{font-size:clamp(10px,.62vw,13px)}
+  .pdp-compare-table tbody th[scope="row"]{font-size:clamp(11px,.68vw,14px)}
+  .pdp-compare-table tbody td{font-size:clamp(10px,.62vw,13px)}
+}
