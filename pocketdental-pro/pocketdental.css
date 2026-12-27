@@ -752,3 +752,103 @@
   .pdp-compare-table tbody th[scope="row"]{font-size:clamp(11px,.68vw,14px)}
   .pdp-compare-table tbody td{font-size:clamp(10px,.62vw,13px)}
 }
+
+
+/* Mobile comparison: convert each feature row into a readable comparison card. */
+@media (max-width:700px){
+  .pdp-compare-summary p{font-size:10px;line-height:1.55}
+  .pdp-compare-table-wrap{overflow:visible;border:0;background:transparent;box-shadow:none}
+  .pdp-compare-scroll{overflow:visible!important;width:100%;padding:0}
+  .pdp-compare-table,
+  .pdp-compare-table tbody{display:block;width:100%;min-width:0;max-width:none}
+  .pdp-compare-table{border-collapse:separate;border-spacing:0}
+  .pdp-compare-table thead{display:none}
+  .pdp-compare-table tbody tr:not(.pdp-compare-group){
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:0 10px;
+    margin:0 0 12px;
+    padding:13px;
+    border:1px solid #dce8ef;
+    border-radius:14px;
+    background:#fff;
+    box-shadow:0 7px 20px rgba(12,45,72,.055);
+  }
+  .pdp-compare-table tbody tr:not(.pdp-compare-group) th[scope="row"]{
+    display:block;
+    grid-column:1/-1;
+    width:auto;max-width:none;min-width:0;
+    padding:0 0 11px!important;
+    margin:0 0 5px;
+    border:0;border-bottom:1px solid #e8eff4;
+    background:transparent!important;
+    color:#173b59;
+    font-size:12px!important;
+    line-height:1.4;
+    font-weight:850;
+    overflow-wrap:normal;
+  }
+  .pdp-compare-table tbody tr:not(.pdp-compare-group) td{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:5px;
+    min-width:0;
+    width:auto;
+    padding:8px 6px!important;
+    border:0;
+    border-bottom:1px solid #f0f3f6;
+    background:transparent!important;
+    font-size:10px!important;
+    text-align:right;
+  }
+  .pdp-compare-table tbody tr:not(.pdp-compare-group) td:before{
+    content:"";
+    flex:1;
+    min-width:0;
+    color:#62788c;
+    font-size:9px;
+    line-height:1.25;
+    font-weight:750;
+    text-align:left;
+  }
+  .pdp-compare-table tbody tr:not(.pdp-compare-group) td:nth-of-type(1):before{content:"PocketDental Pro"}
+  .pdp-compare-table tbody tr:not(.pdp-compare-group) td:nth-of-type(2):before{content:"BestoSys"}
+  .pdp-compare-table tbody tr:not(.pdp-compare-group) td:nth-of-type(3):before{content:"Dentee"}
+  .pdp-compare-table tbody tr:not(.pdp-compare-group) td:nth-of-type(4):before{content:"PappyJoe"}
+  .pdp-compare-table tbody tr:not(.pdp-compare-group) td:nth-of-type(5):before{content:"denSMART"}
+  .pdp-compare-table tbody tr:not(.pdp-compare-group) td:nth-of-type(6):before{content:"Cliniify"}
+  .pdp-compare-table tbody tr:not(.pdp-compare-group) td:nth-of-type(7):before{content:"Dentobees"}
+  .pdp-compare-table tbody tr:not(.pdp-compare-group) td.pdp-compare-pocket{
+    background:#eaf8f4!important;
+    border-radius:7px;
+    box-shadow:none;
+  }
+  .pdp-compare-table .pdp-compare-mark{
+    flex:0 0 22px;
+    min-width:22px;width:22px;height:22px;
+    border-radius:7px;font-size:11px;
+  }
+  .pdp-compare-table tbody tr.pdp-compare-group{
+    display:block;
+    margin:22px 0 11px;
+    border:0;
+    background:transparent;
+  }
+  .pdp-compare-table tbody tr.pdp-compare-group:first-child{margin-top:0}
+  .pdp-compare-table tbody tr.pdp-compare-group th{
+    display:block;width:100%;padding:10px 12px!important;
+    border-radius:8px;
+    background:linear-gradient(90deg,#e4f2f8,#f1f8fa)!important;
+    color:#174866!important;
+    font-size:9px!important;
+    line-height:1.4;
+  }
+  .pdp-compare-legend{gap:9px 14px;line-height:1.4}
+}
+@media(max-width:380px){
+  .pdp-compare-table tbody tr:not(.pdp-compare-group){padding:10px;gap:0 7px}
+  .pdp-compare-table tbody tr:not(.pdp-compare-group) th[scope="row"]{font-size:11px!important}
+  .pdp-compare-table tbody tr:not(.pdp-compare-group) td{padding:7px 3px!important}
+  .pdp-compare-table tbody tr:not(.pdp-compare-group) td:before{font-size:8px}
+}
