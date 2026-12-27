@@ -1,6 +1,9 @@
 # Changelog
 
 ## 2026-12-27
+- Redesigned the mobile comparison matrix as a compact, colourful eight-column table matching the desktop visual language; all seven brands remain visible without horizontal scrolling, with smaller typography, compact status marks and distinct brand headers. Comparison data unchanged.
+
+## 2026-12-27
 - Fixed the comparison PDF button no-response issue by registering its click handler before other page scripts and adding guarded error feedback and cache-busting.
 - Updated the static-site validator to ignore URL query strings when resolving local asset paths.
 
