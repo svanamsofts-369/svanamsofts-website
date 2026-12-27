@@ -1,6 +1,11 @@
 # Changelog
 
 ## 2026-12-27
+- Fixed PocketDental Pro comparison Print / Save as PDF so it exports only the comparison matrix, using a landscape print layout with all seven brand columns; the rest of the landing page is excluded.
+
+# Changelog
+
+## 2026-12-27
 - Reworked the PocketDental Pro comparison matrix for mobile: each feature becomes a readable card with all seven brand statuses labelled, while the full-width desktop table and comparison data remain unchanged.
 
 ## 2026-12-27
