@@ -1,6 +1,9 @@
 # Changelog
 
 ## 2026-12-27
+- Fixed the comparison PDF button no-response issue by registering its click handler before other page scripts, adding guarded error feedback, and cache-busting the page JavaScript.
+
+## 2026-12-27
 - Corrected comparison PDF export with an explicit print-only mode that isolates the comparison table and excludes the rest of the landing page.
 
 ## 2026-12-27
