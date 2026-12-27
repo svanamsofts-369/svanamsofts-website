@@ -1,6 +1,9 @@
 # Changelog
 
 ## 2026-12-27
+- Corrected comparison PDF export with an explicit print-only mode that isolates the comparison table and excludes the rest of the landing page.
+
+## 2026-12-27
 - Fixed PocketDental Pro comparison Print / Save as PDF so it exports only the comparison matrix, using a landscape print layout with all seven brand columns; the rest of the landing page is excluded.
 
 # Changelog

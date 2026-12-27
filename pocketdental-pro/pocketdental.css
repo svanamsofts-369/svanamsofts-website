@@ -896,3 +896,26 @@
   .pdp-compare-table .pdp-compare-mark{min-width:18px!important;width:18px!important;height:18px!important;font-size:9pt!important}
   .pdp-compare-table .pdp-compare-pocket-head:before{display:block!important}
 }
+
+/* Hard-isolated comparison PDF mode; enabled only by the comparison print button. */
+@media print {
+  html.pdp-print-mode, html.pdp-print-mode body, html.pdp-print-mode body.pdp-page {
+    display:block!important;width:100%!important;min-height:0!important;height:auto!important;
+    margin:0!important;padding:0!important;overflow:visible!important;background:#fff!important;
+  }
+  html.pdp-print-mode body.pdp-page > *:not(main) { display:none!important; }
+  html.pdp-print-mode body.pdp-page > main { display:block!important;width:100%!important;margin:0!important;padding:0!important; }
+  html.pdp-print-mode body.pdp-page > main > *:not(.pdp-comparison) { display:none!important; }
+  html.pdp-print-mode .pdp-comparison { display:block!important;position:static!important;width:100%!important;max-width:none!important;margin:0!important;padding:0!important;overflow:visible!important; }
+  html.pdp-print-mode .pdp-comparison > *:not(.pdp-compare-table-wrap) { display:none!important; }
+  html.pdp-print-mode .pdp-compare-table-wrap, html.pdp-print-mode .pdp-compare-scroll {
+    display:block!important;width:100%!important;max-width:none!important;margin:0!important;padding:0!important;
+    overflow:visible!important;border:0!important;box-shadow:none!important;
+  }
+  html.pdp-print-mode .pdp-compare-table { display:table!important;width:100%!important;max-width:none!important;min-width:0!important;table-layout:fixed!important;border-collapse:collapse!important; }
+  html.pdp-print-mode .pdp-compare-table thead { display:table-header-group!important; }
+  html.pdp-print-mode .pdp-compare-table tbody { display:table-row-group!important; }
+  html.pdp-print-mode .pdp-compare-table tr { display:table-row!important;break-inside:avoid!important;page-break-inside:avoid!important; }
+  html.pdp-print-mode .pdp-compare-table th, html.pdp-print-mode .pdp-compare-table td { display:table-cell!important; }
+  html.pdp-print-mode .pdp-compare-table td:before { display:none!important;content:none!important; }
+}

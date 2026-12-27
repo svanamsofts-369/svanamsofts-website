@@ -258,4 +258,13 @@
       window.open(url, '_blank', 'noopener,noreferrer');
     });
   }
+
+  // Explicitly isolate the comparison matrix before opening the print dialog.
+  window.printComparisonOnly = () => {
+    const root = document.documentElement;
+    const cleanup = () => root.classList.remove('pdp-print-mode');
+    root.classList.add('pdp-print-mode');
+    window.addEventListener('afterprint', cleanup, { once: true });
+    window.print();
+  };
 })();
