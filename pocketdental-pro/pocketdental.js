@@ -1,4 +1,34 @@
 (() => {
+  // Register PDF export before any other page code can fail.
+  const printComparisonOnly = () => {
+    const root = document.documentElement;
+    const button = document.getElementById('pdp-compare-print-button');
+    try {
+      if (!document.querySelector('.pdp-comparison .pdp-compare-table')) {
+        throw new Error('Comparison table is unavailable on this page.');
+      }
+      root.classList.add('pdp-print-mode');
+      window.addEventListener('afterprint', () => root.classList.remove('pdp-print-mode'), { once: true });
+      window.print();
+    } catch (error) {
+      root.classList.remove('pdp-print-mode');
+      if (button) button.textContent = 'PDF unavailable — use browser Print';
+      console.error('PocketDental Pro comparison PDF export failed:', error);
+    }
+  };
+  window.printComparisonOnly = printComparisonOnly;
+  const bindComparisonPrint = () => {
+    const button = document.getElementById('pdp-compare-print-button');
+    if (button && !button.dataset.printBound) {
+      button.dataset.printBound = 'true';
+      button.addEventListener('click', event => {
+        event.preventDefault();
+        printComparisonOnly();
+      });
+    }
+  };
+  bindComparisonPrint();
+
   const menuButton = document.querySelector('.menu-toggle');
   const nav = document.querySelector('.pdp-nav');
   if (menuButton && nav) {
@@ -259,12 +289,4 @@
     });
   }
 
-  // Explicitly isolate the comparison matrix before opening the print dialog.
-  window.printComparisonOnly = () => {
-    const root = document.documentElement;
-    const cleanup = () => root.classList.remove('pdp-print-mode');
-    root.classList.add('pdp-print-mode');
-    window.addEventListener('afterprint', cleanup, { once: true });
-    window.print();
-  };
 })();
