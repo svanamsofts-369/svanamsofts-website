@@ -1,6 +1,9 @@
 # Changelog
 
 ## 2026-12-27
+- Reworked the PocketDental Pro comparison matrix for mobile: each feature becomes a readable card with all seven brand statuses labelled, while the full-width desktop table and comparison data remain unchanged.
+
+## 2026-12-27
 - Expanded the PocketDental Pro comparison matrix to the full available page width, giving all seven brand columns more room while keeping the table free of horizontal scrolling.
 
 ## 2026-12-27
