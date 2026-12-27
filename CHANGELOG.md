@@ -1,6 +1,9 @@
 # Changelog
 
 ## 2026-12-27
+- Refined the PocketDental Pro comparison matrix presentation with improved visual hierarchy, readable table spacing, a stronger highlighted PocketDental Pro column, responsive horizontal scrolling, and print layout. Comparison data unchanged.
+
+## 2026-12-27
 - Added a responsive seven-brand dental software comparison matrix to the PocketDental Pro product page, including print/save-to-PDF styling and a free-trial call to action.
 
 ## 2026-12-27
