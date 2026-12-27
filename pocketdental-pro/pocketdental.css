@@ -852,3 +852,47 @@
   .pdp-compare-table tbody tr:not(.pdp-compare-group) td{padding:7px 3px!important}
   .pdp-compare-table tbody tr:not(.pdp-compare-group) td:before{font-size:8px}
 }
+
+
+/* Print / Save as PDF: export only the comparison matrix, never the landing page. */
+@page{size:landscape;margin:10mm}
+@media print{
+  html,body{width:100%!important;margin:0!important;padding:0!important;background:#fff!important}
+  body>*{display:none!important}
+  body>main{display:block!important;width:100%!important;margin:0!important;padding:0!important}
+  body>main>section:not(.pdp-comparison){display:none!important}
+  body>main>.pdp-comparison{
+    display:block!important;position:static!important;inset:auto!important;
+    width:100%!important;max-width:none!important;margin:0!important;padding:0!important;
+    overflow:visible!important;background:#fff!important;
+  }
+  .pdp-comparison>*:not(.pdp-compare-table-wrap){display:none!important}
+  .pdp-compare-table-wrap,.pdp-compare-scroll{
+    display:block!important;width:100%!important;max-width:none!important;
+    margin:0!important;padding:0!important;overflow:visible!important;
+    border:0!important;border-radius:0!important;box-shadow:none!important;
+  }
+  .pdp-compare-table{
+    display:table!important;width:100%!important;max-width:none!important;min-width:0!important;
+    table-layout:fixed!important;border-collapse:collapse!important;font-size:8pt!important;
+  }
+  .pdp-compare-table thead{display:table-header-group!important}
+  .pdp-compare-table tbody{display:table-row-group!important}
+  .pdp-compare-table tr{display:table-row!important;break-inside:avoid;page-break-inside:avoid}
+  .pdp-compare-table th,.pdp-compare-table td{
+    display:table-cell!important;padding:5px 4px!important;font-size:7pt!important;
+    line-height:1.25!important;overflow-wrap:anywhere!important;
+    border:1px solid #dce5eb!important;
+  }
+  .pdp-compare-table thead th{height:auto!important;min-height:0!important}
+  .pdp-compare-table thead th:first-child,
+  .pdp-compare-table tbody th[scope="row"]{width:22%!important;max-width:22%!important;min-width:0!important}
+  .pdp-compare-table thead th:not(:first-child){width:11.142857%!important;max-width:11.142857%!important}
+  .pdp-compare-table tbody tr.pdp-compare-group th{
+    display:table-cell!important;padding:6px!important;
+    background:#e8f3f8!important;color:#174866!important;
+  }
+  .pdp-compare-table td:before{display:none!important;content:none!important}
+  .pdp-compare-table .pdp-compare-mark{min-width:18px!important;width:18px!important;height:18px!important;font-size:9pt!important}
+  .pdp-compare-table .pdp-compare-pocket-head:before{display:block!important}
+}
