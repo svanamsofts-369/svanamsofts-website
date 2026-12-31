@@ -103,3 +103,12 @@ The header and footer on all main pages use the original wordmark PNG directly i
 - The first catalogue entry is Disciplined AI Alarm v1.0.3. The direct customer download control stays disabled until the signed APK is published to the public file host and its file size and SHA-256 are recorded.
 - Use `DOWNLOAD-CENTRE-PUBLISHING.md` for the release-publishing checklist and file-hosting setup.
 - Large APK files should be delivered from a public Cloudflare R2 bucket on a dedicated downloads subdomain, not as Cloudflare Pages static assets. Do not use expiring/private GitHub Actions artifacts as customer download URLs.
+
+
+## Download analytics
+
+- Private dashboard: `/download-analytics.html`.
+- The website records Disciplined AI Alarm v1.0.3 download-link activations from the homepage, download catalogue and product page.
+- Cloudflare Pages Functions and a D1 database store timestamp, app, version and source only; no IP address or personal identifier is stored.
+- Follow `DOWNLOAD-ANALYTICS-SETUP.md` to configure the `DOWNLOAD_ANALYTICS_DB` D1 binding and `DOWNLOAD_ANALYTICS_ADMIN_TOKEN` secret.
+- Metrics are download-link requests, not confirmed completed APK transfers or installations.
