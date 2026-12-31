@@ -1,4 +1,5 @@
 ## 2026-12-31
+- Made the original Disciplined AI Alarm hero illustration clickable; clicking the image now opens the official v1.0.3 APK download directly, with keyboard focus support and hover feedback.
 - Connected the original user-uploaded daily-routine PNG to the Disciplined AI Alarm hero, replacing the temporary SVG artwork; retained responsive image styling and added a cache-busting asset version.
 - Refreshed the daily-routine hero illustration with a colourful wake-up, meditation, exercise, focused-work and study scene; added cache-busted loading and stronger headline contrast, wrapping and responsive visibility.
 - Fixed vertical page scrolling on the Disciplined AI Alarm and Downloads pages: replaced body-level `overflow:hidden` rules with horizontal-only clipping while preserving normal vertical document scrolling.
