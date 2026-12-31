@@ -1,3 +1,35 @@
+## 2026-12-31
+- Updated the Disciplined AI Alarm product-catalogue card to reflect its broader everyday-routine purpose, with clear wellbeing and study-support positioning plus a direct official v1.0.3 APK download action and separate product-details link.
+- Replaced the homepage's generic download-centre panel with a full Disciplined AI Alarm featured-product section: everyday-routine messaging, direct official v1.0.3 APK download button, clickable daily-routine illustration, product-details link, Android/version metadata and responsive styling. Preserved the existing PocketDental Pro homepage segment and all other sections.
+- Made the original Disciplined AI Alarm hero illustration clickable; clicking the image now opens the official v1.0.3 APK download directly, with keyboard focus support and hover feedback.
+- Connected the original user-uploaded daily-routine PNG to the Disciplined AI Alarm hero, replacing the temporary SVG artwork; retained responsive image styling and added a cache-busting asset version.
+- Refreshed the daily-routine hero illustration with a colourful wake-up, meditation, exercise, focused-work and study scene; added cache-busted loading and stronger headline contrast, wrapping and responsive visibility.
+- Fixed vertical page scrolling on the Disciplined AI Alarm and Downloads pages: replaced body-level `overflow:hidden` rules with horizontal-only clipping while preserving normal vertical document scrolling.
+- Rebuilt the Disciplined AI Alarm hero and opening journey around a relatable everyday-routine story, with a six-moment sample day (wake-up, meditation, exercise, work, Study Guardian and evening reset), clear feature-to-reminder mapping, prominent download calls to action and responsive timeline styling. Clearly labels the daily schedule as an example users configure themselves.
+- Repositioned Disciplined AI Alarm as an everyday routine companion, not only a student study app; added broader life-routine messaging for meditation, exercise planning, work and learning.
+- Highlighted the currently available meditation reminder preset and clarified that dedicated exercise voice/music alarms remain a planned enhancement; exercise time can be scheduled using routine alarms.
+- Replaced the student-only hero artwork with a daily-rhythm illustration spanning meditation, exercise, focused work and study.
+- Improved product-page reading accessibility with larger typography, more generous spacing and stronger contrast across the product catalogue, Disciplined AI Alarm and ClinicQueue pages.
+- Introduced distinct product visual identities: warm plum/amber for Disciplined AI Alarm, calm clinic blue/white for ClinicQueue, and a neutral catalogue that distinguishes each product card.
+- Added a custom illustrated study-scene graphic to the Disciplined AI Alarm product page.
+- Expanded current-capability presentation without claiming universal app blocking, guaranteed focus or medical posture assessment.
+
+## 2026-12-31
+- Reorganised website navigation around a Products catalogue with dedicated Disciplined AI Alarm and ClinicQueue product pages.
+- Expanded the Disciplined AI Alarm page with parent-guided study routine and serious exam-preparation guidance, including clear limits around distraction blocking and monitoring claims.
+- Removed the standalone Disciplined AI Alarm navigation link and the body-level overflow restriction from its product page to preserve normal scrolling.
+
+## 2026-12-31
+- Expanded the Disciplined AI Alarm product page with a practical feature guide, Study Guardian setup details, on-device AI and privacy explanation, Android/camera/activation requirements, FAQs and direct support information.
+- Published the official v1.0.3 signed APK download button on the download catalogue and product page. Linked directly to the published GitHub release; confirmed the uploaded asset is 80.6 MB and its SHA-256 matches the local APK.
+- Updated release status, installation guidance and FAQs to reflect the published, checksum-verified APK. Production deployment remains unchanged.
+
+## 2026-12-31
+- Added a dedicated Disciplined AI Alarm promotional landing page explaining its intended audiences, practical benefits, simple four-step use flow, on-device AI behaviour and current posture-guidance limitations. Linked the page from the homepage and official download catalogue.
+- Added a dedicated official app-download centre at `/downloads.html`, initially featuring Disciplined AI Alarm v1.0.3 with app purpose, platform/version metadata, privacy/connectivity notes, installation steps and FAQs.
+- Added prominent Downloads navigation and a homepage download-centre feature panel. The customer download control remains safely inactive until the signed APK is published to a public download host.
+- Added a publishing guide describing the recommended Cloudflare R2 delivery path for APK files that exceed the 25 MiB Cloudflare Pages asset limit. No production deployment or APK hosting configuration was changed.
+
 # Changelog
 
 ## 2026-12-27

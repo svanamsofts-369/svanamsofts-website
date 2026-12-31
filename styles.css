@@ -398,3 +398,140 @@ html body .floating-social{left:22px!important;right:auto!important}
 .pd-home-stats strong{display:block;font-size:17px;color:#087bca;margin-top:6px}
 @media(max-width:1000px){.nav-pocketdental{padding:10px 11px!important;font-size:9px!important}}
 @media(max-width:700px){.pd-home-feature{padding:60px 7%}.pd-home-feature-grid{grid-template-columns:1fr;gap:36px}.pd-home-window{transform:none}.pd-home-window-body{grid-template-columns:65px 1fr}}
+
+
+/* Official app download centre */
+.nav .nav-download{display:inline-flex;align-items:center;gap:8px;padding:12px 15px;border:1px solid rgba(0,198,255,.42);border-radius:7px;background:linear-gradient(115deg,#087bff,#00a9df);color:#fff!important;font-weight:800;box-shadow:0 8px 22px rgba(0,123,255,.22)}
+.nav .nav-download span{color:#fff;font-size:13px;margin:0}
+.nav .nav-download:hover{color:#fff!important;filter:brightness(1.1);transform:translateY(-1px)}
+@media(max-width:1000px) and (min-width:701px){.nav .nav-download{padding:10px 11px;font-size:10px}}
+@media(max-width:700px){.nav .nav-download{display:flex;justify-content:center;margin-top:16px;padding:13px 16px}}
+.download-home-feature{position:relative;overflow:hidden;padding:80px max(7%,calc((100% - 1260px)/2));background:radial-gradient(ellipse at 85% 45%,rgba(0,123,255,.22),transparent 38%),linear-gradient(115deg,#101c31,#0a1425 68%,#0b1f44);border-bottom:1px solid var(--line)}
+.download-home-feature:after{content:"";position:absolute;right:-120px;top:-180px;width:480px;height:480px;border:1px solid rgba(0,198,255,.16);border-radius:50%;box-shadow:0 0 0 42px rgba(0,198,255,.025),0 0 0 90px rgba(0,198,255,.018);pointer-events:none}
+.download-home-feature-grid{position:relative;z-index:1;max-width:1260px;margin:auto;display:grid;grid-template-columns:1fr .72fr;align-items:center;gap:9%}
+.download-home-feature .section-kicker{color:#69dcff}
+.download-home-feature h2{font-size:clamp(38px,5.3vw,68px);line-height:1.04;letter-spacing:-.075em;margin:22px 0;color:#fff}
+.download-home-feature h2 em{color:#6bdcff}
+.download-home-feature p{max-width:560px;color:#b8c9dd;font-size:13px;line-height:1.9}
+.download-home-primary{display:inline-flex;align-items:center;gap:18px;margin-top:19px;padding:15px 18px;background:linear-gradient(110deg,#087bff,#00b8ef);border-radius:6px;color:#fff;font-size:11px;font-weight:800;box-shadow:0 12px 30px rgba(0,123,255,.22)}
+.download-home-primary span{font-size:15px}
+.download-home-side{position:relative;display:flex;flex-direction:column;align-items:flex-start;padding:27px;border:1px solid rgba(118,193,255,.25);border-radius:13px;background:linear-gradient(145deg,rgba(255,255,255,.09),rgba(255,255,255,.025));box-shadow:0 25px 65px rgba(0,0,0,.25)}
+.download-home-index{font:8px var(--mono);letter-spacing:1.3px;color:#8da6c2}
+.download-home-icon{width:100px;height:100px;margin:27px 0 20px;display:grid;place-items:center;border:1px solid rgba(0,198,255,.45);border-radius:24px;background:radial-gradient(circle at 35% 25%,#1f5e9c,#101c31 70%);color:#e8f8ff;box-shadow:0 0 50px rgba(0,123,255,.18)}
+.download-home-icon svg{width:70px;height:70px}
+.download-home-side strong{font-size:18px;letter-spacing:-.5px}
+.download-home-side>span:not(.download-home-index){font:8px var(--mono);letter-spacing:1px;color:#6bdcff;margin-top:8px}
+.download-home-rule{height:1px;width:100%;background:var(--line);margin:20px 0 15px}
+.download-home-side>a{font-size:10px;font-weight:800;color:#d8efff}
+.download-home-side>a span{color:#5bd9ff;margin-left:8px}
+@media(max-width:800px){.download-home-feature{padding-top:65px;padding-bottom:65px}.download-home-feature-grid{grid-template-columns:1fr;gap:32px}.download-home-side{max-width:420px}}
+@media(max-width:700px){.download-home-feature h2{font-size:clamp(40px,11vw,58px)}.download-home-side{padding:22px}}
+/* Dedicated download page */
+.download-page{overflow-x:clip;overflow-y:visible}
+.download-hero{display:grid;grid-template-columns:1.1fr .9fr;gap:7%;align-items:center;padding-top:90px;padding-bottom:76px;min-height:510px}
+.download-hero h1{font-size:clamp(52px,7vw,88px);letter-spacing:-.085em;line-height:.99;margin:27px 0 20px}
+.download-hero h1 em{color:#65d9ff}
+.download-hero-copy>p{max-width:590px;color:#b7c4d7;font-size:14px;line-height:1.9}
+.download-hero-points{display:flex;flex-wrap:wrap;gap:10px;margin-top:27px}
+.download-hero-points span{display:inline-flex;align-items:center;gap:8px;padding:9px 11px;border:1px solid var(--line);background:rgba(255,255,255,.025);font:8px var(--mono);letter-spacing:.5px;color:#d5e4f5}
+.download-hero-points i{width:6px;height:6px;border-radius:50%;background:#00c6ff;box-shadow:0 0 10px #00c6ff}
+.download-hero-art{position:relative;min-height:340px;display:grid;place-items:center}
+.download-hero-orbit{position:absolute;width:310px;height:310px;border:1px solid rgba(0,198,255,.19);border-radius:50%;box-shadow:0 0 0 35px rgba(0,198,255,.025),0 0 0 70px rgba(0,198,255,.016)}
+.download-hero-orbit:after{content:"";position:absolute;inset:25px;border:1px dashed rgba(160,195,230,.25);border-radius:50%}
+.download-hero-device{position:relative;z-index:1;width:190px;height:250px;border:1px solid rgba(108,202,255,.5);border-radius:23px;background:linear-gradient(145deg,#1a3453,#0b1729 75%);box-shadow:0 30px 75px rgba(0,0,0,.45),0 0 55px rgba(0,123,255,.17);display:flex;flex-direction:column;align-items:center;justify-content:center}
+.download-hero-device svg{width:105px;height:105px;color:#eaf8ff}
+.download-hero-device strong{font:9px var(--mono);letter-spacing:1.3px;color:#a6dfff;margin-top:20px}
+.download-hero-device small{font:7px var(--mono);letter-spacing:1px;color:#829bb5;margin-top:8px}
+.download-art-caption{position:absolute;right:0;bottom:20px;font:8px var(--mono);letter-spacing:1px;color:#839bb6}
+.download-intro-strip{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin-top:7px;border:1px solid var(--line);background:var(--line)}
+.download-intro-strip>div{padding:19px 20px;background:#0d1523}
+.download-intro-strip small{display:block;font:8px var(--mono);letter-spacing:1.1px;color:#7e9ab9;margin-bottom:8px}
+.download-intro-strip strong{font-size:12px;color:#eff7ff}
+.download-catalog{padding-top:75px;padding-bottom:85px}
+.download-section-heading{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:28px}
+.download-section-heading h2{font-size:clamp(31px,4vw,48px);letter-spacing:-.07em;margin:12px 0 0}
+.download-section-heading h2 em{color:#5bd7ff}
+.download-section-heading p{max-width:360px;font-size:10px;line-height:1.8;color:var(--muted);margin:0}
+.release-card{display:grid;grid-template-columns:.85fr 1.15fr;gap:0;border:1px solid rgba(117,190,255,.24);background:linear-gradient(140deg,rgba(22,39,63,.94),rgba(11,18,31,.96));box-shadow:0 28px 80px rgba(0,0,0,.22);scroll-margin-top:110px}
+.release-art{position:relative;min-height:420px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:radial-gradient(ellipse at center,rgba(0,123,255,.24),transparent 68%),linear-gradient(145deg,#10223a,#0a1423)}
+.release-art:before,.release-art:after{content:"";position:absolute;width:260px;height:260px;border:1px solid rgba(0,198,255,.2);border-radius:50%}
+.release-art:after{width:330px;height:330px;border-style:dashed;opacity:.6}
+.release-art-icon{position:relative;z-index:1;width:148px;height:148px;display:grid;place-items:center;border-radius:35px;border:1px solid rgba(0,198,255,.48);background:linear-gradient(145deg,#1d4771,#0c1a2d);box-shadow:0 22px 55px rgba(0,0,0,.38),0 0 50px rgba(0,123,255,.25)}
+.release-art-icon svg{width:100px;height:100px;color:#eaf8ff}
+.release-art-index{position:absolute;left:22px;bottom:20px;font:8px var(--mono);letter-spacing:1px;color:#89a5c1}
+.release-details{padding:36px 38px}
+.release-topline{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.release-category{font:8px var(--mono);letter-spacing:1.3px;color:#67dcff}
+.release-version{padding:7px 9px;border:1px solid rgba(0,198,255,.32);border-radius:30px;font:8px var(--mono);letter-spacing:.6px;color:#e3f5ff}
+.release-details h3{font-size:clamp(27px,3.2vw,38px);letter-spacing:-1.7px;margin:22px 0 10px}
+.release-lede{font-size:12px;line-height:1.85;color:#bdcadb;max-width:650px}
+.release-tags{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 23px}
+.release-tags span{padding:7px 9px;border:1px solid var(--line);font:8px var(--mono);color:#c9d8e9}
+.release-specs{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:0 0 22px}
+.release-spec{padding:12px 13px;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.07)}
+.release-spec dt{font:7px var(--mono);letter-spacing:1.1px;color:#7e9bb9;margin-bottom:6px}
+.release-spec dd{margin:0;font-size:11px;font-weight:800;color:#edf6ff}
+.release-feature-list{display:grid;grid-template-columns:1fr 1fr;gap:10px 18px;margin:0 0 25px;padding:0;list-style:none}
+.release-feature-list li{position:relative;padding-left:16px;font-size:10px;line-height:1.7;color:#ced9e8}
+.release-feature-list li:before{content:"";position:absolute;left:0;top:6px;width:6px;height:6px;border-radius:50%;background:#1dc9f2;box-shadow:0 0 10px rgba(29,201,242,.45)}
+.release-download-row{display:flex;align-items:center;gap:15px;flex-wrap:wrap}
+.release-download-button{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:48px;padding:0 19px;border:0;border-radius:6px;background:#1b3551;color:#a7bacd;font-size:10px;font-weight:800;cursor:not-allowed}
+.release-download-button span{font-size:16px;color:#70bde9}
+.release-download-button:disabled{opacity:1}
+.release-download-note{font-size:9px;line-height:1.7;color:#91a5bc;max-width:360px}
+.release-download-note strong{color:#e7f4ff}
+.release-status-panel{margin-top:20px;padding:14px 16px;border-left:2px solid #00c6ff;background:rgba(0,198,255,.07);font-size:10px;line-height:1.8;color:#c7d9eb}
+.release-status-panel strong{color:#f2f9ff}
+.download-info-band{padding:72px 0;background:#0d1523;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.download-info-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:8%}
+.download-info-grid h2{font-size:clamp(30px,4vw,45px);line-height:1.1;letter-spacing:-.07em;margin:15px 0}
+.download-info-grid h2 em{color:#66dbff}
+.download-info-grid>div:first-child p{max-width:330px;color:var(--muted);font-size:11px;line-height:1.85}
+.download-steps{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.download-step{border-top:1px solid rgba(0,198,255,.4);padding-top:13px}
+.download-step>span{font:9px var(--mono);color:#67dcff}
+.download-step h3{font-size:12px;margin:12px 0 6px}
+.download-step p{font-size:9px;line-height:1.8;color:#aebed1;margin:0}
+.download-faq{padding-top:75px;padding-bottom:75px}
+.download-faq h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.07em;margin:13px 0 28px}
+.download-faq h2 em{color:#68dcff}
+.download-faq-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.download-faq-item{padding:21px;border:1px solid var(--line);background:rgba(255,255,255,.025)}
+.download-faq-item h3{font-size:12px;margin:0 0 8px}
+.download-faq-item p{font-size:10px;line-height:1.8;color:var(--muted);margin:0}
+.download-support{padding:28px 7%;border-top:1px solid var(--line);background:#0d1523;text-align:center}
+.download-support p{font-size:10px;line-height:1.8;color:var(--muted);margin:0}
+.download-support a{color:#72dfff;font-weight:800}
+@media(max-width:900px){.download-hero{grid-template-columns:1fr .72fr;gap:3%}.release-card{grid-template-columns:.65fr 1.35fr}.release-details{padding:28px 25px}}
+@media(max-width:700px){.download-hero{grid-template-columns:1fr;padding-top:68px;padding-bottom:48px;min-height:0}.download-hero h1{font-size:clamp(52px,13vw,76px)}.download-hero-art{min-height:250px;margin-top:10px}.download-hero-orbit{width:230px;height:230px}.download-hero-device{width:150px;height:190px}.download-hero-device svg{width:76px;height:76px}.download-art-caption{right:12px;bottom:2px}.download-intro-strip{grid-template-columns:1fr}.download-intro-strip>div{padding:15px 17px}.download-catalog{padding-top:58px;padding-bottom:65px}.download-section-heading{display:block}.download-section-heading p{margin-top:15px}.release-card{grid-template-columns:1fr}.release-art{min-height:225px}.release-art:before{width:180px;height:180px}.release-art:after{width:230px;height:230px}.release-art-icon{width:112px;height:112px;border-radius:27px}.release-art-icon svg{width:78px;height:78px}.release-details{padding:25px 20px}.release-details h3{font-size:29px;margin:17px 0 9px}.release-feature-list{grid-template-columns:1fr}.release-download-row{align-items:flex-start;flex-direction:column}.download-info-band{padding:58px 0}.download-info-grid{grid-template-columns:1fr;gap:30px}.download-steps{gap:17px}.download-faq{padding-top:58px;padding-bottom:58px}.download-faq-list{grid-template-columns:1fr}}
+@media(max-width:380px){.release-specs,.download-steps{grid-template-columns:1fr}.release-details{padding:22px 16px}.release-download-note{max-width:none}}
+
+@media(min-width:1001px) and (max-width:1400px){.site-header{padding-left:3%;padding-right:3%}.site-header .brand-logo{width:235px}.nav{gap:14px}.nav>a,.nav-dropdown-trigger{font-size:10px}.nav .nav-cta{padding:10px 11px}.nav .nav-download{padding:10px 11px}}
+
+/* Homepage featured product: Disciplined AI Alarm */
+.alarm-home-feature{padding-top:92px;padding-bottom:92px;background:radial-gradient(ellipse at 78% 48%,#a6534229,transparent 42%),linear-gradient(118deg,#2d2038,#38283f 58%,#241c31);border-bottom:1px solid #ffffff18}
+.alarm-home-feature:after{border-color:#ffc47722;box-shadow:0 0 0 42px #ffc47708,0 0 0 90px #ffc47705}
+.alarm-home-grid{grid-template-columns:1.05fr .95fr;gap:7%}
+.alarm-home-feature .section-kicker{color:#ffc477}
+.alarm-home-feature h2{font-size:clamp(43px,5.6vw,74px);line-height:.99;letter-spacing:-.075em;margin:22px 0;color:#fff7ed}
+.alarm-home-feature h2 em{color:#ffc477}
+.alarm-home-feature p{max-width:610px;color:#eadde4;font-size:15px;line-height:1.85}
+.alarm-home-feature .alarm-home-lead{font-size:clamp(18px,1.8vw,22px);line-height:1.55;font-weight:800;color:#fff7ed}
+.alarm-home-actions{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:23px}
+.alarm-home-download{background:linear-gradient(110deg,#e88b58,#f2bd6b);color:#35263b;padding:17px 21px;font-size:13px;border-radius:9px;box-shadow:0 12px 32px #d77c4c33}
+.alarm-home-download span{color:#35263b}
+.alarm-home-details{font-size:12px;font-weight:800;color:#fff1df}
+.alarm-home-details span{color:#ffc477;margin-left:7px}
+.alarm-home-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:28px;color:#d6bdc9;font:9px var(--mono);letter-spacing:1px}
+.alarm-home-meta i{font-style:normal;color:#ffc477}
+.alarm-home-visual{min-width:0;padding:20px;border:1px solid #f2c17e40;border-radius:18px;background:linear-gradient(145deg,#ffffff12,#ffffff05);box-shadow:0 25px 65px #0004}
+.alarm-home-visual>.download-home-index{display:block;margin:3px 4px 16px;color:#f0c99f}
+.alarm-home-art-link{display:block;border-radius:12px;overflow:hidden;cursor:pointer;outline-offset:5px;transition:transform .2s ease,filter .2s ease}
+.alarm-home-art-link:hover{transform:translateY(-3px);filter:brightness(1.05)}
+.alarm-home-art-link:focus-visible{outline:3px solid #ffc477}
+.alarm-home-art-link img{display:block;width:100%;height:auto;border-radius:12px}
+.alarm-home-visual-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:17px 4px 2px;color:#fff7ed}
+.alarm-home-visual-foot strong{font-size:14px}
+.alarm-home-visual-foot span{font:9px var(--mono);letter-spacing:.6px;color:#ffd49a}
+@media(max-width:800px){.alarm-home-feature{padding-top:65px;padding-bottom:65px}.alarm-home-grid{grid-template-columns:1fr;gap:34px}.alarm-home-visual{max-width:620px}}
+@media(max-width:600px){.alarm-home-feature h2{font-size:clamp(42px,12vw,60px)}.alarm-home-feature p{font-size:14px}.alarm-home-actions{align-items:flex-start;gap:17px;flex-direction:column}.alarm-home-visual{padding:13px}.alarm-home-visual-foot{align-items:flex-start;flex-direction:column}}
