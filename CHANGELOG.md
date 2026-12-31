@@ -1,4 +1,7 @@
 ## 2026-12-31
+- Repositioned Disciplined AI Alarm as an everyday routine companion, not only a student study app; added broader life-routine messaging for meditation, exercise planning, work and learning.
+- Highlighted the currently available meditation reminder preset and clarified that dedicated exercise voice/music alarms remain a planned enhancement; exercise time can be scheduled using routine alarms.
+- Replaced the student-only hero artwork with a daily-rhythm illustration spanning meditation, exercise, focused work and study.
 - Improved product-page reading accessibility with larger typography, more generous spacing and stronger contrast across the product catalogue, Disciplined AI Alarm and ClinicQueue pages.
 - Introduced distinct product visual identities: warm plum/amber for Disciplined AI Alarm, calm clinic blue/white for ClinicQueue, and a neutral catalogue that distinguishes each product card.
 - Added a custom illustrated study-scene graphic to the Disciplined AI Alarm product page.
