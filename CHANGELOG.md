@@ -1,4 +1,5 @@
 ## 2026-12-31
+- Replaced the homepage's generic download-centre panel with a full Disciplined AI Alarm featured-product section: everyday-routine messaging, direct official v1.0.3 APK download button, clickable daily-routine illustration, product-details link, Android/version metadata and responsive styling. Preserved the existing PocketDental Pro homepage segment and all other sections.
 - Made the original Disciplined AI Alarm hero illustration clickable; clicking the image now opens the official v1.0.3 APK download directly, with keyboard focus support and hover feedback.
 - Connected the original user-uploaded daily-routine PNG to the Disciplined AI Alarm hero, replacing the temporary SVG artwork; retained responsive image styling and added a cache-busting asset version.
 - Refreshed the daily-routine hero illustration with a colourful wake-up, meditation, exercise, focused-work and study scene; added cache-busted loading and stronger headline contrast, wrapping and responsive visibility.
