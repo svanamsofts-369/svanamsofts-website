@@ -50,3 +50,27 @@ document.addEventListener('click', event => {
     dropdown.querySelector('.nav-dropdown-trigger')?.setAttribute('aria-expanded', 'false');
   });
 });
+
+
+// Disciplined AI Alarm download analytics. Count link activations, not completed transfers.
+document.addEventListener('click', event => {
+  const link = event.target.closest('a[href]');
+  if (!link) return;
+  let destination;
+  try { destination = new URL(link.href, window.location.href); } catch { return; }
+  if (destination.hostname !== 'github.com' ||
+      destination.pathname !== '/svanamsofts-369/Disciplined-AI-Alarm-/releases/download/v1.0.3/app-release.apk') return;
+
+  event.preventDefault();
+  const source = window.location.pathname === '/downloads.html' ? 'downloads' :
+    window.location.pathname === '/disciplined-ai-alarm.html' ? 'product' : 'home';
+  const target = destination.href;
+  const continueToDownload = () => { window.location.assign(target); };
+
+  fetch('/api/download-event', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ app: 'disciplined-ai-alarm', version: '1.0.3', source }),
+    keepalive: true
+  }).catch(() => {}).finally(continueToDownload);
+});
