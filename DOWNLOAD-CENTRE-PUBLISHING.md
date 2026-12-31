@@ -4,7 +4,7 @@
 
 - Website page: `downloads.html`.
 - Homepage entry point: header Downloads button and homepage download-centre feature.
-- First app: **Disciplined AI Alarm**, Android APK, version **1.0.3**.
+- First app: **Disciplined AI Alarm**, Android APK, version **1.0.3**, minimum Android **7.0 (API 24)** verified from the app's Gradle configuration.
 - The signed v1.0.3 release passed the Android release build/signature verification workflow, but the public APK file is not yet hosted.
 - The customer-facing Download APK control must remain disabled until the hosted file has been uploaded and verified.
 - Production website deployment has not been performed by this change.
