@@ -427,7 +427,7 @@ html body .floating-social{left:22px!important;right:auto!important}
 @media(max-width:800px){.download-home-feature{padding-top:65px;padding-bottom:65px}.download-home-feature-grid{grid-template-columns:1fr;gap:32px}.download-home-side{max-width:420px}}
 @media(max-width:700px){.download-home-feature h2{font-size:clamp(40px,11vw,58px)}.download-home-side{padding:22px}}
 /* Dedicated download page */
-.download-page{overflow:hidden}
+.download-page{overflow-x:clip;overflow-y:visible}
 .download-hero{display:grid;grid-template-columns:1.1fr .9fr;gap:7%;align-items:center;padding-top:90px;padding-bottom:76px;min-height:510px}
 .download-hero h1{font-size:clamp(52px,7vw,88px);letter-spacing:-.085em;line-height:.99;margin:27px 0 20px}
 .download-hero h1 em{color:#65d9ff}
