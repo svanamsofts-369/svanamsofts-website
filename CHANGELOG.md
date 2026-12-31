@@ -1,4 +1,5 @@
 ## 2026-12-31
+- Added a dedicated Disciplined AI Alarm promotional landing page explaining its intended audiences, practical benefits, simple four-step use flow, on-device AI behaviour and current posture-guidance limitations. Linked the page from the homepage and official download catalogue.
 - Added a dedicated official app-download centre at `/downloads.html`, initially featuring Disciplined AI Alarm v1.0.3 with app purpose, platform/version metadata, privacy/connectivity notes, installation steps and FAQs.
 - Added prominent Downloads navigation and a homepage download-centre feature panel. The customer download control remains safely inactive until the signed APK is published to a public download host.
 - Added a publishing guide describing the recommended Cloudflare R2 delivery path for APK files that exceed the 25 MiB Cloudflare Pages asset limit. No production deployment or APK hosting configuration was changed.
