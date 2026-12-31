@@ -1,4 +1,9 @@
 ## 2026-12-31
+- Expanded the Disciplined AI Alarm product page with a practical feature guide, Study Guardian setup details, on-device AI and privacy explanation, Android/camera/activation requirements, FAQs and direct support information.
+- Published the official v1.0.3 signed APK download button on the download catalogue and product page. Linked directly to the published GitHub release; confirmed the uploaded asset is 80.6 MB and its SHA-256 matches the local APK.
+- Updated release status, installation guidance and FAQs to reflect the published, checksum-verified APK. Production deployment remains unchanged.
+
+## 2026-12-31
 - Added a dedicated Disciplined AI Alarm promotional landing page explaining its intended audiences, practical benefits, simple four-step use flow, on-device AI behaviour and current posture-guidance limitations. Linked the page from the homepage and official download catalogue.
 - Added a dedicated official app-download centre at `/downloads.html`, initially featuring Disciplined AI Alarm v1.0.3 with app purpose, platform/version metadata, privacy/connectivity notes, installation steps and FAQs.
 - Added prominent Downloads navigation and a homepage download-centre feature panel. The customer download control remains safely inactive until the signed APK is published to a public download host.
