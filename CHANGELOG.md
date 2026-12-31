@@ -1,4 +1,5 @@
 ## 2026-12-31
+- Refreshed the daily-routine hero illustration with a colourful wake-up, meditation, exercise, focused-work and study scene; added cache-busted loading and stronger headline contrast, wrapping and responsive visibility.
 - Fixed vertical page scrolling on the Disciplined AI Alarm and Downloads pages: replaced body-level `overflow:hidden` rules with horizontal-only clipping while preserving normal vertical document scrolling.
 - Rebuilt the Disciplined AI Alarm hero and opening journey around a relatable everyday-routine story, with a six-moment sample day (wake-up, meditation, exercise, work, Study Guardian and evening reset), clear feature-to-reminder mapping, prominent download calls to action and responsive timeline styling. Clearly labels the daily schedule as an example users configure themselves.
 - Repositioned Disciplined AI Alarm as an everyday routine companion, not only a student study app; added broader life-routine messaging for meditation, exercise planning, work and learning.
