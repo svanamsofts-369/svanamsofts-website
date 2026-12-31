@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#0B1F44">
+  <title>Download Analytics | SVANAMSOFTS</title>
+  <style>
+    :root{color-scheme:dark;font-family:Manrope,system-ui,sans-serif;background:#08152d;color:#edf5ff}
+    *{box-sizing:border-box}body{margin:0;padding:32px 18px;background:radial-gradient(circle at 80% 0,#123a67 0,transparent 38%),#08152d;min-height:100vh}
+    main{max-width:920px;margin:0 auto}.eyebrow{color:#72d8ff;font-size:12px;letter-spacing:.16em;font-weight:800}h1{font-size:clamp(30px,5vw,48px);margin:12px 0}p{color:#aebed3;line-height:1.6}
+    .panel,.metric{background:#10233f;border:1px solid #294565;border-radius:16px;padding:20px}.panel{margin:24px 0}.auth{display:flex;gap:10px;flex-wrap:wrap}
+    input{flex:1;min-width:220px;padding:13px;border-radius:9px;border:1px solid #45617f;background:#07172c;color:white}
+    button{border:0;border-radius:9px;padding:13px 20px;background:#0b9be8;color:white;font-weight:800;cursor:pointer}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}.metric small{display:block;color:#aebed3}.metric strong{display:block;font-size:34px;margin-top:8px}
+    h2{font-size:19px;margin:28px 0 12px}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;background:#10233f;border-radius:12px;overflow:hidden}th,td{text-align:left;padding:12px;border-bottom:1px solid #294565}th{color:#7edcff;font-size:12px;text-transform:uppercase}
+    #status{min-height:24px;color:#ffc978}a{color:#7edcff}.note{font-size:13px}
+  </style>
+</head>
+<body>
+<main>
+  <div class="eyebrow">SVANAMSOFTS / PRIVATE ADMIN</div>
+  <h1>Download analytics</h1>
+  <p>Disciplined AI Alarm download-link activity from the official website.</p>
+  <section class="panel">
+    <label for="admin-token">Admin access token</label>
+    <div class="auth" style="margin-top:10px">
+      <input id="admin-token" type="password" autocomplete="off" placeholder="Enter the configured admin token">
+      <button id="load" type="button">Load analytics</button>
+    </div>
+    <p id="status" role="status">Analytics are available after the Cloudflare database and secret are configured.</p>
+  </section>
+  <section id="results" hidden>
+    <div class="grid">
+      <div class="metric"><small>All-time download-link requests</small><strong id="total">0</strong></div>
+      <div class="metric"><small>Last 30 days</small><strong id="recent-total">0</strong></div>
+    </div>
+    <h2>Daily activity — last 30 days</h2><div class="table-wrap"><table><thead><tr><th>Date (UTC)</th><th>Requests</th></tr></thead><tbody id="daily"></tbody></table></div>
+    <h2>By app version</h2><div class="table-wrap"><table><thead><tr><th>App</th><th>Version</th><th>Requests</th></tr></thead><tbody id="versions"></tbody></table></div>
+    <h2>By website location</h2><div class="table-wrap"><table><thead><tr><th>Source</th><th>Requests</th></tr></thead><tbody id="sources"></tbody></table></div>
+    <p class="note" id="metric-note"></p>
+  </section>
+  <p><a href="/downloads.html">← Back to official downloads</a></p>
+</main>
+<script>
+const tokenInput = document.getElementById("admin-token");
+const statusEl = document.getElementById("status");
+const results = document.getElementById("results");
+const totalFor = rows => rows.reduce((sum, row) => sum + Number(row.count || 0), 0);
+function addRows(id, rows, columns) {
+  const body = document.getElementById(id);
+  body.replaceChildren();
+  if (!rows.length) {
+    const tr = document.createElement("tr"); const td = document.createElement("td");
+    td.colSpan = columns.length; td.textContent = "No recorded activity yet."; tr.append(td); body.append(tr); return;
+  }
+  rows.forEach(row => {
+    const tr = document.createElement("tr");
+    columns.forEach(key => { const td = document.createElement("td"); td.textContent = String(row[key] ?? ""); tr.append(td); });
+    body.append(tr);
+  });
+}
+document.getElementById("load").addEventListener("click", async () => {
+  const token = tokenInput.value.trim();
+  if (!token) { statusEl.textContent = "Enter your admin token."; return; }
+  statusEl.textContent = "Loading…"; results.hidden = true;
+  try {
+    const response = await fetch("/api/admin/download-analytics", { headers: { Authorization: `Bearer ${token}` }, cache: "no-store" });
+    const data = await response.json();
+    if (!response.ok) throw new Error(data.error || "Unable to load analytics.");
+    document.getElementById("total").textContent = Number(data.total || 0).toLocaleString();
+    const recentTotal = totalFor(data.last30Days || []);
+    document.getElementById("recent-total").textContent = recentTotal.toLocaleString();
+    addRows("daily", data.last30Days || [], ["day", "count"]);
+    addRows("versions", data.byVersion || [], ["app_id", "version", "count"]);
+    addRows("sources", data.bySource || [], ["source", "count"]);
+    document.getElementById("metric-note").textContent = data.metric || "";
+    results.hidden = false; statusEl.textContent = "Analytics loaded.";
+  } catch (error) { statusEl.textContent = error.message; }
+});
+</script>
+</body>
+</html>
