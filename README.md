@@ -34,6 +34,7 @@ After the first deployment, add `svanamsofts.com` and optionally `www.svanamsoft
 ## Project structure
 
 - `index.html` — homepage content and metadata
+- `downloads.html` — official app download catalogue, release details and installation guidance
 - `solutions.html` — mobile, web, business and automation capabilities
 - `about.html` — company positioning and working approach
 - `404.html` — custom not-found page for Cloudflare Pages
@@ -53,6 +54,7 @@ The approved master artwork is defined in [`BRAND-ASSETS-LOCK.md`](BRAND-ASSETS-
 ## Website pages added
 
 - Home: `/`
+- Official app downloads: `/downloads.html`
 - Solutions: `/solutions.html`
 - About: `/about.html`
 - Not found: `/404.html`

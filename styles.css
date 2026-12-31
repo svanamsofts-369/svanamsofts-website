@@ -443,7 +443,7 @@ html body .floating-social{left:22px!important;right:auto!important}
 .download-hero-device strong{font:9px var(--mono);letter-spacing:1.3px;color:#a6dfff;margin-top:20px}
 .download-hero-device small{font:7px var(--mono);letter-spacing:1px;color:#829bb5;margin-top:8px}
 .download-art-caption{position:absolute;right:0;bottom:20px;font:8px var(--mono);letter-spacing:1px;color:#839bb6}
-.download-intro-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin-top:7px;border:1px solid var(--line);background:var(--line)}
+.download-intro-strip{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin-top:7px;border:1px solid var(--line);background:var(--line)}
 .download-intro-strip>div{padding:19px 20px;background:#0d1523}
 .download-intro-strip small{display:block;font:8px var(--mono);letter-spacing:1.1px;color:#7e9ab9;margin-bottom:8px}
 .download-intro-strip strong{font-size:12px;color:#eff7ff}
