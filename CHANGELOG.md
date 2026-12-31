@@ -1,4 +1,9 @@
 ## 2026-12-31
+- Reorganised website navigation around a Products catalogue with dedicated Disciplined AI Alarm and ClinicQueue product pages.
+- Expanded the Disciplined AI Alarm page with parent-guided study routine and serious exam-preparation guidance, including clear limits around distraction blocking and monitoring claims.
+- Removed the standalone Disciplined AI Alarm navigation link and the body-level overflow restriction from its product page to preserve normal scrolling.
+
+## 2026-12-31
 - Expanded the Disciplined AI Alarm product page with a practical feature guide, Study Guardian setup details, on-device AI and privacy explanation, Android/camera/activation requirements, FAQs and direct support information.
 - Published the official v1.0.3 signed APK download button on the download catalogue and product page. Linked directly to the published GitHub release; confirmed the uploaded asset is 80.6 MB and its SHA-256 matches the local APK.
 - Updated release status, installation guidance and FAQs to reflect the published, checksum-verified APK. Production deployment remains unchanged.
