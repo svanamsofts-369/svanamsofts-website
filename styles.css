@@ -507,3 +507,31 @@ html body .floating-social{left:22px!important;right:auto!important}
 @media(max-width:380px){.release-specs,.download-steps{grid-template-columns:1fr}.release-details{padding:22px 16px}.release-download-note{max-width:none}}
 
 @media(min-width:1001px) and (max-width:1400px){.site-header{padding-left:3%;padding-right:3%}.site-header .brand-logo{width:235px}.nav{gap:14px}.nav>a,.nav-dropdown-trigger{font-size:10px}.nav .nav-cta{padding:10px 11px}.nav .nav-download{padding:10px 11px}}
+
+/* Homepage featured product: Disciplined AI Alarm */
+.alarm-home-feature{padding-top:92px;padding-bottom:92px;background:radial-gradient(ellipse at 78% 48%,#a6534229,transparent 42%),linear-gradient(118deg,#2d2038,#38283f 58%,#241c31);border-bottom:1px solid #ffffff18}
+.alarm-home-feature:after{border-color:#ffc47722;box-shadow:0 0 0 42px #ffc47708,0 0 0 90px #ffc47705}
+.alarm-home-grid{grid-template-columns:1.05fr .95fr;gap:7%}
+.alarm-home-feature .section-kicker{color:#ffc477}
+.alarm-home-feature h2{font-size:clamp(43px,5.6vw,74px);line-height:.99;letter-spacing:-.075em;margin:22px 0;color:#fff7ed}
+.alarm-home-feature h2 em{color:#ffc477}
+.alarm-home-feature p{max-width:610px;color:#eadde4;font-size:15px;line-height:1.85}
+.alarm-home-feature .alarm-home-lead{font-size:clamp(18px,1.8vw,22px);line-height:1.55;font-weight:800;color:#fff7ed}
+.alarm-home-actions{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:23px}
+.alarm-home-download{background:linear-gradient(110deg,#e88b58,#f2bd6b);color:#35263b;padding:17px 21px;font-size:13px;border-radius:9px;box-shadow:0 12px 32px #d77c4c33}
+.alarm-home-download span{color:#35263b}
+.alarm-home-details{font-size:12px;font-weight:800;color:#fff1df}
+.alarm-home-details span{color:#ffc477;margin-left:7px}
+.alarm-home-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:28px;color:#d6bdc9;font:9px var(--mono);letter-spacing:1px}
+.alarm-home-meta i{font-style:normal;color:#ffc477}
+.alarm-home-visual{min-width:0;padding:20px;border:1px solid #f2c17e40;border-radius:18px;background:linear-gradient(145deg,#ffffff12,#ffffff05);box-shadow:0 25px 65px #0004}
+.alarm-home-visual>.download-home-index{display:block;margin:3px 4px 16px;color:#f0c99f}
+.alarm-home-art-link{display:block;border-radius:12px;overflow:hidden;cursor:pointer;outline-offset:5px;transition:transform .2s ease,filter .2s ease}
+.alarm-home-art-link:hover{transform:translateY(-3px);filter:brightness(1.05)}
+.alarm-home-art-link:focus-visible{outline:3px solid #ffc477}
+.alarm-home-art-link img{display:block;width:100%;height:auto;border-radius:12px}
+.alarm-home-visual-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:17px 4px 2px;color:#fff7ed}
+.alarm-home-visual-foot strong{font-size:14px}
+.alarm-home-visual-foot span{font:9px var(--mono);letter-spacing:.6px;color:#ffd49a}
+@media(max-width:800px){.alarm-home-feature{padding-top:65px;padding-bottom:65px}.alarm-home-grid{grid-template-columns:1fr;gap:34px}.alarm-home-visual{max-width:620px}}
+@media(max-width:600px){.alarm-home-feature h2{font-size:clamp(42px,12vw,60px)}.alarm-home-feature p{font-size:14px}.alarm-home-actions{align-items:flex-start;gap:17px;flex-direction:column}.alarm-home-visual{padding:13px}.alarm-home-visual-foot{align-items:flex-start;flex-direction:column}}
