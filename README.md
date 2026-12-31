@@ -92,3 +92,12 @@ The header and footer on all main pages use the original wordmark PNG directly i
 - Product imagery and future screenshot slots: `assets/pocketdental-pro/README.md`.
 - The current trial form prepares an email to `svanamsofts@gmail.com`; the dentist sends it from the active email address they want verified. This is a request workflow, not automated email verification or account provisioning. The SvanamSOFTS team must verify the request and issue the secure PocketDental Pro invitation. No passwords are collected or emailed by this form.
 - All new content is on `feature/pocketdental-pro-launch`; production `main` remains unchanged until approved.
+
+
+## Official app download centre
+
+- Public catalogue page: `/downloads.html`.
+- The homepage now features a dedicated Downloads entry point.
+- The first catalogue entry is Disciplined AI Alarm v1.0.3. The direct customer download control stays disabled until the signed APK is published to the public file host and its file size and SHA-256 are recorded.
+- Use `DOWNLOAD-CENTRE-PUBLISHING.md` for the release-publishing checklist and file-hosting setup.
+- Large APK files should be delivered from a public Cloudflare R2 bucket on a dedicated downloads subdomain, not as Cloudflare Pages static assets. Do not use expiring/private GitHub Actions artifacts as customer download URLs.
