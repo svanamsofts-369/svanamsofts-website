@@ -1,4 +1,10 @@
 ## 2026-12-31
+- Improved product-page reading accessibility with larger typography, more generous spacing and stronger contrast across the product catalogue, Disciplined AI Alarm and ClinicQueue pages.
+- Introduced distinct product visual identities: warm plum/amber for Disciplined AI Alarm, calm clinic blue/white for ClinicQueue, and a neutral catalogue that distinguishes each product card.
+- Added a custom illustrated study-scene graphic to the Disciplined AI Alarm product page.
+- Expanded current-capability presentation without claiming universal app blocking, guaranteed focus or medical posture assessment.
+
+## 2026-12-31
 - Reorganised website navigation around a Products catalogue with dedicated Disciplined AI Alarm and ClinicQueue product pages.
 - Expanded the Disciplined AI Alarm page with parent-guided study routine and serious exam-preparation guidance, including clear limits around distraction blocking and monitoring claims.
 - Removed the standalone Disciplined AI Alarm navigation link and the body-level overflow restriction from its product page to preserve normal scrolling.
