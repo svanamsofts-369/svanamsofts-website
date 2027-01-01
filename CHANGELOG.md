@@ -1,4 +1,8 @@
 ## 2027-01-01
+
+## 2027-01-01
+- Switched all Disciplined AI Alarm v1.0.3 APK download links and release-details links to the dedicated public downloads repository. Updated click analytics matching to track the public APK URL; source attribution remains home, downloads or product. Counts download-link activations, not completed downloads or installs.
+
 - Documented Cloudflare Pages Preview-only D1 binding and admin-secret configuration for download analytics; clarified that Preview changes take effect on the next preview deployment and Production remains unchanged until explicit approval.
 
 - Fixed semantic-version validation in the download analytics event endpoint so valid `MAJOR.MINOR.PATCH` versions are accepted.
