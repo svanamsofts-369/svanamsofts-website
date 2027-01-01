@@ -22,3 +22,12 @@ The private dashboard provides all-time requests, daily activity for the last 30
 ## Important existing release-hosting caveat
 
 This analytics change does not alter the APK host or release URL. The current website points to the GitHub Release asset in `svanamsofts-369/Disciplined-AI-Alarm-`. Verify that the release asset is publicly downloadable by a logged-out visitor before promoting the website download button. Analytics counts requests; it cannot make a private GitHub repository's release asset public.
+
+## Cloudflare Pages environment-specific configuration
+
+Cloudflare Pages keeps Preview and Production variables and bindings separate. For safe testing, configure these values under the **Preview** environment before deploying this feature branch:
+
+- Secret: `DOWNLOAD_ANALYTICS_ADMIN_TOKEN` (type `secret_text`; use the same private token entered in the Preview dashboard).
+- D1 binding: variable name `DOWNLOAD_ANALYTICS_DB`, linked to `svanamsofts-download-analytics`.
+
+The Preview branch setting should include non-production branches. Do not change the Production branch or Production variables/bindings as part of preview setup. A settings change takes effect on the next Preview deployment. Verify both API endpoints and the private dashboard on the Preview URL before considering production; production requires separate explicit owner approval.
