@@ -22,7 +22,7 @@ export async function onRequestPost({ request, env }) {
   const version = String(payload.version || "");
   const source = String(payload.source || "");
 
-  if (appId !== APP_ID || !/^\\d+\\.\\d+\\.\\d+$/.test(version) || !ALLOWED_SOURCES.has(source)) {
+  if (appId !== APP_ID || !/^\d+\.\d+\.\d+$/.test(version) || !ALLOWED_SOURCES.has(source)) {
     return Response.json({ error: "Invalid download event." }, { status: 400 });
   }
 
