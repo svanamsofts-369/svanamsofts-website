@@ -1,3 +1,6 @@
+## 2027-01-01
+- Documented Cloudflare Pages Preview-only D1 binding and admin-secret configuration for download analytics; clarified that Preview changes take effect on the next preview deployment and Production remains unchanged until explicit approval.
+
 - Fixed semantic-version validation in the download analytics event endpoint so valid `MAJOR.MINOR.PATCH` versions are accepted.
 ## 2026-12-31\n- Added privacy-conscious Disciplined AI Alarm download-link analytics: same-origin event endpoint, Cloudflare D1 schema, token-protected private dashboard, source/version breakdown and setup guide. Counts link requests rather than claiming completed transfers. Existing APK destination is preserved; Cloudflare D1 binding and admin secret setup plus preview testing are required before analytics is operational.\n\n## 2026-12-31
 - Updated the Disciplined AI Alarm product-catalogue card to reflect its broader everyday-routine purpose, with clear wellbeing and study-support positioning plus a direct official v1.0.3 APK download action and separate product-details link.
