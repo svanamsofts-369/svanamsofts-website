@@ -59,7 +59,7 @@ document.addEventListener('click', event => {
   let destination;
   try { destination = new URL(link.href, window.location.href); } catch { return; }
   if (destination.hostname !== 'github.com' ||
-      destination.pathname !== '/svanamsofts-369/Disciplined-AI-Alarm-/releases/download/v1.0.3/app-release.apk') return;
+      destination.pathname !== '/svanamsofts-369/Disciplined-AI-Alarm-Downloads/releases/download/v1.0.3/app-release.apk') return;
 
   event.preventDefault();
   const source = window.location.pathname === '/downloads.html' ? 'downloads' :
